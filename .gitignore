@@ -1,0 +1,7 @@
+data/
+*.jar
+*.bin
+*.pem
+*.sig
+*.idx
+__pycache__/

@@ -1,0 +1,54 @@
+name: Build signed catalogue
+on:
+  schedule:
+    - cron: '27 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+concurrency:
+  group: catalogue
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Fetch and validate public listings
+        run: |
+          for i in 1 2 3; do
+            if python3 fetch.py; then exit 0; fi
+            sleep 10
+          done
+          exit 1
+      - name: Test compiler and generate file
+        run: python3 compile.py
+      - name: Publish only a changed, signed catalogue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SIGNING_KEY: ${{ secrets.CATALOG_SIGNING_KEY }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          digest=$(sha256sum catalog.bin | cut -d' ' -f1)
+          if gh release download --pattern catalog.idx --output previous.idx; then
+            if [ "$(head -n1 previous.idx | cut -d' ' -f4)" = "$digest" ]; then
+              echo "No catalogue changes"
+              exit 0
+            fi
+          fi
+          version=$(date -u +%s)
+          printf "Efirno.3 %s %s %s" "$version" "$(stat -c%s catalog.bin)" "$digest" > header
+          printf '%s\n' "$SIGNING_KEY" | openssl dgst -sha256 -sign /dev/stdin -out catalog.sig header
+          unset SIGNING_KEY
+          openssl dgst -sha256 -verify public.pem -signature catalog.sig header
+          (cat header; echo; base64 -w0 catalog.sig; echo) > catalog.idx
+          gh release create "r$version" catalog.bin catalog.idx --title "Эфирно · $(date -u '+%F %R UTC')" --notes "Signed Efirno.3 • SHA-256 $digest" --latest --target "$GITHUB_SHA"

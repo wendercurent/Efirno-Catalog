@@ -227,6 +227,8 @@ object Importer {
         Key("Vetta24.ru","SD") to Source("https://serv24.vintera.tv/vetta/vetta_office/playlist.m3u8", 480),
         Key("VmesteRF.ru","SD") to Source("https://cdn-01.bonus-tv.ru/vmesterf/index.m3u8", 1080),
         Key("ZvezdaPlus.ru","SD") to Source("https://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/index.m3u8", 1080),
+        Key("TotalmusicConcerts.uk","SD") to Source("https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/master.m3u8", 1080),
+        Key("TotalmusicDance.uk","SD") to Source("https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8", 1080),
     )
 
     fun compile(dir: File, subdivisions: Map<String, String>, cities: Map<String, String>): List<Channel> {

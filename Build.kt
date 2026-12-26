@@ -45,10 +45,14 @@ fun main(args:Array<String>) {
     val cities=mutableMapOf<String,String>()
     File(directory,"subdivisions.json").rows { subdivisions[it.str("code")]=it.str("name") }
     File(directory,"cities.json").rows { if(it.str("subdivision").isNotEmpty()) cities[it.str("code")]=it.str("subdivision") }
-    val rows=patch(Importer.compile(directory,subdivisions,cities,File("editions.tsv").readLines()),File("corrections.json").readText())
+    val editions=File("editions.tsv").readLines()
+    val imported=File("fast.tsv").useLines { Importer.compile(directory,subdivisions,cities,editions,it) }
+    val rows=patch(imported,File("corrections.json").readText())
     require(rows.size in 9500..40000 && rows.map { it.id }.distinct().size==rows.size && rows.count { it.country=="RU" }>200)
     val file=File("catalog.bin")
     CatalogFile.write(rows,file)
     check(CatalogFile.read(file.inputStream())==rows)
     println("Channels = "+rows.size+", streams = "+rows.sumOf { it.sources.size })
+    println("Unique URLs = "+rows.flatMap { it.sources }.map { it.url }.toSet().size+
+        ", restricted = "+rows.count { it.restricted })
 }

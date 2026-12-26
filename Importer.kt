@@ -167,7 +167,7 @@ object Importer {
         "OkkoFutbol.ru" to " [xmltv=OkkoFootball.ru] [xmltv=okko-football]"
     )
     private val countryTag = Regex("tvg-country=\"([A-Za-z]{2})\"")
-    private val transient = Regex(
+    internal val transient = Regex(
         """(?i)eyJ[\w-]+\.|[?&/;](?:[\w.-]*token|[\w.-]*auth[\w.-]*|hdnt[ls]|(?:api[_-]?)?key|""" +
             """pass(?:word)?|secret|signature|sign|ticket|session(?:id)?|admin|account|user(?:name)?|""" +
             """[\w.-]*uuid|(?:ads\.)?device_?id|advertisingid|rdid)="""
@@ -312,6 +312,8 @@ object Importer {
         Key("86.ru","SD") to Source("https://sitv.ru/hls/s86512.m3u8", 360),
         Key("KaleidoscopeTV.ru","SD") to Source("https://serv25.vintera.tv/kaleidoscop/kaleidoscop_sd/playlist.m3u8", 576),
         Key("MaturTV.ru","SD") to Source("https://public.streaming.matur-tv.ru/hls/h264_aac/stream.m3u8", 1080),
+        // Kostroma's Rus broadcaster retains its official SD feed even when index.m3u omits it.
+        Key("Rus.ru","SD") to Source("https://rt-ct-kostroma-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_KOSTROMA_RUS/variant.m3u8", 576, geo = true),
         Key("S1.ru","SD") to Source("https://sitv.ru/hls/stv512.m3u8", 360),
         Key("ShayanTV.ru","SD") to Source("https://shayanlive.mediacdn.ru/cdn/shayan/playlist.m3u8", 1080),
         Key("SochiLive.ru","HD") to Source("https://serv30.vintera.tv:443/sochilive_site/sochi_stream/playlist.m3u8", 720),
@@ -370,7 +372,7 @@ object Importer {
     }
 
     fun compile(dir: File, subdivisions: Map<String, String>, cities: Map<String, String>,
-                editionLines: List<String> = emptyList()): List<Channel> {
+                editionLines: List<String> = emptyList(), fastLines: Sequence<String>? = null): List<Channel> {
         val blocked = hashSetOf<String>()
         File(dir, "blocklist.json").rows { blocked.add(it.str("channel")) }
         val sources = linkedMapOf<Key, MutableList<Source>>()
@@ -419,6 +421,9 @@ object Importer {
             parseExtra(File(dir, file), extraLogos) { key, source ->
                 val id = key.substringBefore('@')
                 val feed = key.substringAfter('@', "SD")
+                // Nexonic's synthetic nx-* IDs have no iptv-org metadata. They must
+                // not reserve a URL ahead of an exact, reviewed edition match.
+                if (file == "nexonic.m3u" && id.startsWith("nx-")) return@parseExtra
                 if (id !in blocked && id.isNotBlank()) {
                     sources.getOrPut(Key(id, feed)) { mutableListOf() }.add(source.copy(freeTv = false))
                     ids.add(id)
@@ -569,7 +574,8 @@ object Importer {
                 Labels.zones(meta.country, key.version, areas, feed?.zones.orEmpty()),
                 restricted, entries.distinctBy { it.url }.sortedWith(sorted).take(64), images)
         }
-        return result.sortedWith(compareBy<Channel> { it.country != "RU" }
+        val all = if (fastLines == null) result else FastChannels.merge(result, fastLines, blocked, assigned)
+        return all.sortedWith(compareBy<Channel> { it.country != "RU" }
             .thenBy { priority.indexOf(it.id).takeIf { index -> index >= 0 } ?: 999 }
             .thenBy { "@local-" in it.id }.thenBy { it.name })
     }

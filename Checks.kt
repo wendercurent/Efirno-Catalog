@@ -14,7 +14,34 @@ fun main() {
     check(patch(listOf(sample),"""{"one.ru":{"add":["https://tv.example/adult/xxx.m3u8"]}}""").single().restricted)
     checkRegionalSources()
     checkWorldSources()
+    checkFastSources(sample, restricted)
     println("Publisher checks passed")
+}
+
+private fun checkFastSources(sample: Channel, restricted: Channel) {
+    val id = "Fast-0123456789abcdef.us"
+    val url = "https://jmp2.uk/stvp-US12345678"
+    val row = "$id\tLake\tnews\tfalse\tsamsungtvplus\t$url\t-"
+    val backup = "one.ru\tOne\tnews\tfalse\ttest\thttps://tv.example/backup.m3u8\t-"
+    val base = listOf(sample, restricted)
+    val merged = patch(FastChannels.merge(base, sequenceOf(row, row, backup, backup)), "{}")
+    val station = merged.single { it.id == id }
+    check(station.sources.single().url == "$url?format=hls" && !station.restricted)
+    check(merged.single { it.id == sample.id }.sources.size == 2)
+    check(FastChannels.merge(base, sequenceOf(row), blocked = setOf(id)) == base)
+    check(FastChannels.merge(base, sequenceOf(row), assigned = setOf(url)) == base)
+    val rejected = sequenceOf(row.replace("false","true"), row.replace("Lake","XXX"),
+        row.replace(url,"$url?token=secret"), row.replace(".us",".ca"),
+        backup.replace("one.ru","two.ru"), backup.replace("one.ru","missing.ru"),
+        backup.replace("One","Other"), backup.replace("backup","news"))
+    check(FastChannels.merge(base, rejected) == base)
+
+    val lines = java.io.File("fast.tsv").readLines().filterNot { it.startsWith("#") || it.isBlank() }
+    val fields = lines.map { it.split('\t') }
+    check(fields.isNotEmpty() && fields.all { it.size in listOf(7,9) && it[3] == "false" })
+    check(fields.map { it[5] }.toSet().size == lines.size)
+    val extra = FastChannels.merge(emptyList(), lines.asSequence())
+    check(extra.sumOf { it.sources.size } == fields.count { it[0].startsWith("Fast-") })
 }
 
 private fun checkRegionalSources() {
@@ -23,6 +50,7 @@ private fun checkRegionalSources() {
         dir.resolve("blocklist.json").writeText("""[{"channel":"TBN.ru"}]""")
         dir.resolve("channels.json").writeText("""[
             {"id":"MaturTV.ru","country":"RU","name":"Matur TV","is_nsfw":false},
+            {"id":"Rus.ru","country":"RU","name":"Rus","alt_names":["Русь"],"is_nsfw":false},
             {"id":"TBN.ru","country":"RU","name":"TBN","is_nsfw":false},
             {"id":"ABCNews.au","country":"AU","name":"ABC News","is_nsfw":false},
             {"id":"MaderoTV.cl","country":"CL","name":"Madero TV","is_nsfw":false}
@@ -32,7 +60,8 @@ private fun checkRegionalSources() {
             {"channel":"MaturTV.ru","feed":"HD","url":"https://public.streaming.matur-tv.ru/hls/h264_aac/stream.m3u8","quality":"1080p"}
         ]""")
         val rows = patch(Importer.compile(dir, emptyMap(), emptyMap()), "{}")
-        check(rows.map { it.id }.toSet() == setOf("MaturTV.ru","ABCNews.au@Sydney","MaderoTV.cl"))
+        check(rows.map { it.id }.toSet() == setOf("MaturTV.ru","Rus.ru","ABCNews.au@Sydney","MaderoTV.cl"))
+        check(rows.single { it.id == "Rus.ru" }.sources.single().height == 576)
         check(rows.all { publishable(it.sources.single().url) && it.sources.single().url.startsWith("https://") })
     } finally {
         dir.deleteRecursively()
@@ -49,6 +78,10 @@ private fun checkWorldSources() {
         dir.resolve("channels.json").writeText("""[{"id":"Main.in","name":"Main","country":"IN","is_nsfw":false}]""")
         dir.resolve("feeds.json").writeText("""[{"channel":"Main.in","id":"HD","name":"HD"}]""")
         dir.resolve("blocklist.json").writeText("[]")
+        dir.resolve("nexonic.m3u").writeText("""#EXTM3U
+            #EXTINF:-1 tvg-id="nx-sixty-minutes.us",60 Minutes
+            $url
+        """)
         dir.resolve("nexus.m3u").writeText("""#EXTM3U
             #EXTINF:-1 tvg-id="Main.in",Main
             https://tv.example/main.m3u8

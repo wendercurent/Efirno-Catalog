@@ -4,6 +4,18 @@
 
 GitHub Actions проверяет данные каждые шесть часов и при изменениях в main. При ошибке остаётся предыдущий релиз. Файл catalog.idx содержит версию формата, время сборки UTC, размер, SHA-256 и подпись RSA. По этому номеру клиент получает catalog.bin из конкретного релиза. [Последнее обновление](../../releases/latest).
 
+## Региональные каналы и бесплатные интернет-трансляции
+
+Из 6 361 дополнительного адреса 164 относятся к региональным эфирам России. Костромская «Русь» привязана к версии `Rus.ru@SD` в `Importer.kt`, поскольку в основном плейлисте её адрес отсутствует. Остальные 6 360 адресов собраны в [fast.tsv](fast.tsv).
+
+При каждой сборке `FastChannels.kt` сверяет этот список со свежими справочниками и исключает дубли. Запись с обычным ID добавляет резервный адрес только к существующему каналу с тем же названием и страной. Новые каналы получают постоянный ID с префиксом `Fast-`. Список учитывает блокировки и не добавляет адреса к каналам 18+. Исправления из `corrections.json` применяются после объединения.
+
+Обновляйте список в том же формате TSV с явным `is_nsfw=false`. Для Samsung TV Plus сохраняйте исходный URL без параметров. При сборке к нему добавляется `?format=hls`, чтобы плеер Эфирно 2.6.0 распознал поток. Доступность зависит от региона и вещателя.
+
+Источники списка включают [региональные плейлисты simpleTV](https://github.com/Nexterr-origin/simpleTV-Playlists/blob/main/regions), [app-m3u-generator](https://github.com/BuddyChewChew/app-m3u-generator), [Plex](https://github.com/iptvjs/m3u/blob/main/Plex-All.m3u), [i.mjh.nz](https://github.com/matthuisman/i.mjh.nz), [BelmY](https://github.com/BelmY/lista-canales-FTA-m3u) и [APSATTV](https://www.apsattv.com/streams.html). Списки APSATTV предназначены для бесплатного личного использования. Не включайте их в платные сервисы.
+
+Часть записей адаптирована из [Famelack](https://github.com/famelack/famelack-data). Copyright (c) 2026 Famelack LLC. К этим данным применяются условия [лицензии MIT](LICENSE).
+
 ## Международные источники
 
 Дополнительные плейлисты [IPTV Nexus](https://github.com/dearbulut/iptv), [Broadcast Atlas](https://broadcastatlas.com/developers/apps) и [Doubo](https://github.com/streamline-iptv/iptv-playlists) подключены в `fetch.py` и `Importer.kt`. При недоступности одного из них сборка продолжится. Канал должен иметь известный ID и подходящую версию эфира. Два дополнительных адреса взяты из [Teleonline](https://github.com/teleonline/listas), для Гренады используется [плеер GBN](https://gbn.gd/live-television/).

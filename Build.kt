@@ -39,6 +39,18 @@ fun patch(rows:List<Channel>, rules:String):List<Channel> {
     }
 }
 
+internal fun fallbackNames(lines: List<String>): Map<Triple<String,String,String>,String> {
+    val names = mutableMapOf<Triple<String,String,String>,String>()
+    for (line in lines) {
+        if (line.startsWith("#") || line.isBlank()) continue
+        val fields = line.split('\t')
+        require(fields.size == 4 && fields.none { it.isBlank() })
+        val (id, country, canonical, display) = fields
+        require(names.put(Triple(id, country, canonical), display) == null) { "Duplicate name for $id" }
+    }
+    return names
+}
+
 fun main(args:Array<String>) {
     val directory=File(args.firstOrNull() ?: "data")
     val subdivisions=mutableMapOf<String,String>()
@@ -46,7 +58,8 @@ fun main(args:Array<String>) {
     File(directory,"subdivisions.json").rows { subdivisions[it.str("code")]=it.str("name") }
     File(directory,"cities.json").rows { if(it.str("subdivision").isNotEmpty()) cities[it.str("code")]=it.str("subdivision") }
     val editions=File("editions.tsv").readLines()
-    val imported=File("fast.tsv").useLines { Importer.compile(directory,subdivisions,cities,editions,it) }
+    val fallback=fallbackNames(File("fallback-names.tsv").readLines())
+    val imported=File("fast.tsv").useLines { Importer.compile(directory,subdivisions,cities,editions,it,fallback) }
     val rows=patch(imported,File("corrections.json").readText())
     require(rows.size in 9500..40000 && rows.map { it.id }.distinct().size==rows.size && rows.count { it.country=="RU" }>200)
     val file=File("catalog.bin")

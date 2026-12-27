@@ -1,0 +1,54 @@
+﻿Плейлист;Отобрано адресов;Страны;Источник
+amazetamil;143;IN;https://github.com/amazeyourself/tamil-local-iptv/blob/main/channels-nortmp.m3u
+amazetamil;7;IN;https://github.com/amazeyourself/tamil-local-iptv/blob/main/channels-kn.m3u
+amazetamil;1;IN;https://github.com/amazeyourself/tamil-local-iptv/blob/main/channels-ml.m3u
+lg;90;AR, AT, AU, BR, CA, CH, CL, CO, DE, DK, ES, FI, FR, IN, IT, KR, MX, NL, PE, SE, UK, US;https://www.apsattv.com/lg.m3u
+m3ucl;41;CL;https://www.m3u.cl/lista/CL.m3u
+m3ucl;12;AR, CL;https://www.m3u.cl/lista/AR.m3u
+m3ucl;4;PE;https://www.m3u.cl/lista/PE.m3u
+m3ucl;2;BR;https://www.m3u.cl/lista/BR.m3u
+m3ucl;2;CO;https://www.m3u.cl/lista/CO.m3u
+m3ucl;2;VE;https://www.m3u.cl/lista/VE.m3u
+m3ucl;1;BO;https://www.m3u.cl/lista/BO.m3u
+m3ucl;1;CR;https://www.m3u.cl/lista/CR.m3u
+m3ucl;1;MX;https://www.m3u.cl/lista/MX.m3u
+freelivesports;61;US;https://www.apsattv.com/freelivesports.m3u
+orka;49;US;https://www.apsattv.com/orka.m3u
+xiaomi;43;DE, ES, FR, IN, IT, UK, US;https://www.apsattv.com/xiaomi.m3u
+tclplus;33;US;https://www.apsattv.com/tclplus.m3u
+alplox;31;AR, CL;https://raw.githubusercontent.com/Alplox/json-teles/main/channels.m3u
+nanobuo;30;IT;https://raw.githubusercontent.com/Nanobuo/iptv-italia/main/lista_italia.m3u
+iptvorg;25;BR, CN, UK, US;https://github.com/iptv-org/iptv
+iptvlg;22;AU, CA, NZ, US;https://raw.githubusercontent.com/iptvjs/m3u/main/LGTV.m3u
+ngrch;18;RU;https://raw.githubusercontent.com/ngrch/iptv/main/ru_full.m3u
+tdtchannels;17;ES;https://github.com/LaQuay/TDTChannels/blob/master/TELEVISION.md
+mjpark;14;CN, KR;https://github.com/mjpark-dev/iptv/blob/master/korean.m3u
+kogantvplus;13;AU;https://www.apsattv.com/kogantvplus.m3u
+sportstv;12;US;https://www.apsattv.com/sportstv.m3u
+vntv;12;VN;https://github.com/thoike84/iptv-vn/blob/main/phattai84.txt
+nexonic;11;CA, NP, NZ, US;https://github.com/nexonic-technologies/nexonic-iptv
+ceres;10;UK, US;https://raw.githubusercontent.com/CeresLabX/us-tv/main/full_playlist.m3u
+free;10;IT, MN, SK;https://github.com/Free-TV/IPTV
+akiralereal;8;CN, SG;https://github.com/akiralereal/iptv/blob/main/IPTV.m3u
+manoyuva;7;IN;https://github.com/manoyuva/Tamil-Local-TV/blob/main/Tamil-Local-TV-2.m3u
+zeasn;7;FR, US;https://www.apsattv.com/zeasn.m3u
+tundrak;5;IT;https://raw.githubusercontent.com/Tundrak/IPTV-Italia/main/iptvregionale-History/iptvregionale-pre9/iptvREGIONALE-pre9.m3u
+vidaa;5;AU, DE, UK, US;https://www.apsattv.com/vidaa.m3u
+m3upt;3;MO, PT;https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u
+timinside;3;RU;https://raw.githubusercontent.com/timinside/IPTVru/gh-pages/IPTV_all.m3u
+vniptv;3;VN;https://github.com/tranhoangthu/iptv/blob/main/1.m3u
+btc;2;CA, IN;https://github.com/btcchennai/TLTV/blob/main/Tamil%20Local%20TV.m3u
+byrvr;2;AZ;https://raw.githubusercontent.com/byrvr/azeri-iptv/main/playlist.m3u
+skaran;2;IN;https://github.com/skaran1998/tamiltv/blob/main/Live_TV_india.m3u
+teleonline;2;ES;https://raw.githubusercontent.com/teleonline/listas/main/tv.m3u8
+ar2;1;SY;https://raw.githubusercontent.com/microfax/IPTV/main/ara.m3u
+charlieii;1;MX;https://raw.githubusercontent.com/CharlieII/IPTV_mexico/main/lista.m3u
+ftabr;1;BR;https://raw.githubusercontent.com/joaoguidugli/FTA-IPTV-Brasil/master/playlist.m3u8
+goonho;1;KR;https://github.com/GoonhoLee/koreaiptv-auto-updater/blob/main/korean_tv.m3u
+greekfta;1;GR;https://raw.githubusercontent.com/PrantsOP/GreekIptvChannels/main/playlistGR.m3u
+iptvpt;1;CN;https://raw.githubusercontent.com/danielfreire-dev/IPTV/main/m3u-list.m3u
+localnow;1;US;https://www.apsattv.com/localnow.m3u
+qazaq;1;KZ;https://aidoseg.github.io/qazaqiptv/playlist.m3u8
+rewardedtv;1;US;https://www.apsattv.com/rewardedtv.m3u
+xumo;1;US;https://www.apsattv.com/xumo.m3u
+zakarpattya;1;UA;https://raw.githubusercontent.com/ZakarpattyaIPTV/UA/main/ua.m3u

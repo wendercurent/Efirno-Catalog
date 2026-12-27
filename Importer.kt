@@ -372,7 +372,8 @@ object Importer {
     }
 
     fun compile(dir: File, subdivisions: Map<String, String>, cities: Map<String, String>,
-                editionLines: List<String> = emptyList(), fastLines: Sequence<String>? = null): List<Channel> {
+                editionLines: List<String> = emptyList(), fastLines: Sequence<String>? = null,
+                fallbackNames: Map<Triple<String,String,String>,String> = emptyMap()): List<Channel> {
         val blocked = hashSetOf<String>()
         File(dir, "blocklist.json").rows { blocked.add(it.str("channel")) }
         val sources = linkedMapOf<Key, MutableList<Source>>()
@@ -462,8 +463,12 @@ object Importer {
             if (id !in ids || row.str("closed").isNotEmpty()) return@rows
             val flag = row.get("is_nsfw")?.takeIf { it.isJsonPrimitive && it.asJsonPrimitive.isBoolean }
                 ?.asBoolean ?: return@rows
-            val names = listOf(row.str("name")) + row.list("alt_names")
             val country = row.str("country")
+            val canonical = row.str("name")
+            val names = mutableListOf(canonical).apply { addAll(row.list("alt_names")) }
+            // Localized names may be absent from alt_names. Keep exact feed matching for backups.
+            val fallback = fallbackNames[Triple(id, country, canonical)]
+            if (fallback != null && names.none { cyrillic.containsMatchIn(it) }) names.add(fallback)
             val cats = row.list("categories")
             if (country.length != 2 || names.first().isBlank()) return@rows
             val display = if (country in setOf("RU", "BY", "KZ", "KG", "UA"))

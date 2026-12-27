@@ -63,6 +63,13 @@ private fun checkRegionalSources() {
         check(rows.map { it.id }.toSet() == setOf("MaturTV.ru","Rus.ru","ABCNews.au@Sydney","MaderoTV.cl"))
         check(rows.single { it.id == "Rus.ru" }.sources.single().height == 576)
         check(rows.all { publishable(it.sources.single().url) && it.sources.single().url.startsWith("https://") })
+        val names = fallbackNames(listOf("MaturTV.ru\tRU\tMatur TV\tМатур ТВ", "Rus.ru\tRU\tRus\tСтарое имя"))
+        val backup = "MaturTV.ru\tМатур ТВ\tgeneral\tfalse\ttest\thttps://tv.example/backup.m3u8\t-"
+        val localized = Importer.compile(dir, emptyMap(), emptyMap(), fastLines = sequenceOf(backup), fallbackNames = names)
+        check(localized.single { it.id == "MaturTV.ru" }.sources.size == 2)
+        check(localized.single { it.id == "Rus.ru" }.name == "Русь")
+        val renamed = fallbackNames(listOf("MaturTV.ru\tRU\tDifferent TV\tМатур ТВ"))
+        check(Importer.compile(dir, emptyMap(), emptyMap(), fastLines = sequenceOf(backup), fallbackNames = renamed) == rows)
     } finally {
         dir.deleteRecursively()
     }

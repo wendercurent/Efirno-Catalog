@@ -7137,3 +7137,444 @@ Fast-1c23947be32a76d2.vn	TH Quảng Ngãi	general	false	vntv	https://live.mediat
 Fast-5f8f5131b38a00ff.vn	TH Sơn La	general	false	vntv	https://live.mediatech.vn/live/28595222e707a364251b8724717894baa46/playlist.m3u8	-
 Fast-1cc70ffec98ea2ef.vn	TH Tây Ninh 1	general	false	vntv	https://live.mediatech.vn/live/2851dc2c9af68834814a89e61db0faee561/playlist.m3u8	-
 Fast-6dad6be1922a820f.vn	TH Đắk Lắk	general	false	vntv	https://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/playlist.m3u8	-
+Fast-003509c7d4b9bd6d.ae	CGTN China Travel	travel	false	aelg	https://amg01314-cgtn-amg01314c7-lg-uae-10953.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01314-cgtn-cgtnchinatravel-lguae/playlist.m3u8	-
+Fast-6b5947281ea1caf8.ae	YTN	entertainment	false	aelg	https://amg01614-amg01614c1-amgplt0794.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg01614-amg01614c1-amgplt0794/playlist.m3u8	-
+Fast-edc921e7d69bf1f7.al	Metal.Rocks	music	false	rakuten_al	https://amg00771-amg00771c5-rakuten-gb-9713.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00771-kochfilmsfast-metalrocks-rakutengb/playlist.m3u8	-
+Fast-7c5e031f01a53812.al	NASCAR	sports	false	rakuten_al	https://amg26268-amg26268c35-amgplt0018.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg26268-amg26268c35-amgplt0018/playlist.m3u8	-
+Fast-de2e436d0c38648f.ar	Daystar Espanol	general	false	arlg	https://amg22111-amg22111c1-amgplt0046.playout.now3.amagi.tv/smarttv/64wj6m6d8/playlist_cmaf.m3u8	-
+Fast-e26a226f06b9fc0b.at	Ax Men - Die Holzfäller	entertainment	false	rakuten_at	https://amg00276-amg00276c30-rakuten-de-9303.playouts.now.amagi.tv/playlist/amg00276-aetelevisionnetworksfast-axmengermany-rakutende/playlist.m3u8	-
+Fast-eea1ed4c62b88cbe.at	Filmgold	movies	false	rakuten_at	https://mainstreamfilmgold-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-mainstreamfilmgold-rakuten/CDN/playlist.m3u8	-
+Fast-fbc9c4c7524bdfab.at	Fluss-Monster	entertainment	false	rakuten_at	https://rivermonstergermany-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-itv-rivermonstergermany-rakuten/CDN/master.m3u8	-
+Fast-9fe6e87fefa1fc41.at	H2O & Friends	entertainment	false	rakuten_at	https://amg00771-amg00771c22-amgplt0146.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00771-amg00771c22-amgplt0146/playlist.m3u8	-
+Fast-3f5b7df6ba4b3c31.at	KultKrimi	documentary	false	rakuten_at	https://amg01866-amg01866c5-rakuten-de-9565.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01866-mainstreammediaagfast-kultkrimi-rakutende/playlist.m3u8	-
+Fast-7fdbfe32293022a8.at	Merhaba Türkische Filme	movies	false	rakuten_at	https://amg02631-amg02631c1-amgplt0146.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg02631-amg02631c1-amgplt0146/playlist.m3u8	-
+Fast-0ae934c3e1e23a3e.at	Moviedome	movies	false	rakuten_at	https://amg00771-amg00771c4-rakuten-de-10614.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00771-kochfilmsfast-moviedome-rakutende/playlist.m3u8	-
+Fast-4c147db42e50c005.at	NewsWorld	news	false	rakuten_at	https://amg01076-amg01076c26-rakuten-de-8823.playouts.now.amagi.tv/playlist/amg01076-lightning-newsworldgerman-rakutende/playlist.m3u8	-
+Fast-bce984c82ded45f2.at	Rally TV	sports	false	atlg	https://770b51c4e4b24fd39e17d59d4f0c8c0e.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1281-RALLYTVFAST-LG_AT/1281/hls/master/playlist.m3u8	-
+Fast-77e0a73992da5ebe.at	Top Gear	auto	false	rakuten_at	https://amg00793-amg00793c44-rakuten-de-5538.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-topgeargermany-rakutende/playlist.m3u8	-
+Fast-0799a8a34d1b6a12.at	Top Sci-Fi	movies	false	rakuten_at	https://amg00609-amg00609c5-rakuten-uk-3764.playouts.now.amagi.tv/playlist/amg00609-palatinmediafast-topscifi-rakutenuk/playlist.m3u8	-
+Fast-0d57e5b117987b08.at	Top Serien	documentary	false	rakuten_at	https://amg00609-palatinmediafil-cractiontv-rakuten-dhjcp.amagi.tv/hls/amagi_hls_data_rakutenAA-cractiontv-rakuten/CDN/master.m3u8	-
+Fast-0d57e5b117987b08.at	Top Serien	documentary	false	atlg	https://palatinmedia-cractiontv-lg.amagi.tv/hls/amagi_hls_data_palatinme-cractiontv-lg/CDN/master.m3u8	-
+Fast-bdc32d76a8e9423d.at	ZDF kocht!	cooking	false	rakuten_at	https://amg00069-amg00069c6-amgplt0146.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00069-amg00069c6-amgplt0146/playlist.m3u8	-
+Fast-f65eb547b42e9740.au	60 Minutes Australia 24x7	entertainment	false	9fast	https://fast-channels-prod.akamaized.net/out/v1/426fe60b8c1e4b0f921da72848bf55df/live.m3u8	-
+Fast-a89d39c7bcdd35af.au	9 Crime	documentary	false	9fast	https://fast-channels-prod.akamaized.net/out/v1/d8f5fb60797e4c78abc7041864095111/live.m3u8	-
+Samsung-af5454a8d07a5534.au	Action Hollywood Movies	movies	false	ssungaus	https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungau/playlist.m3u8	-
+Fast-6f82abae02dc4a3c.au	CGTN China Travel	travel	false	aulg	https://amg01314-cgtn-amg01314c7-lg-au-10874.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01314-cgtn-cgtnchinatravel-lgau/playlist.m3u8	-
+CricketGold.au	Cricket Gold	sports	false	ssungaus	https://dltcbyrjz4q6b.cloudfront.net/scheduler/scheduleMaster/418.m3u8	-
+Fast-5621ff3d1e9cc397.au	Deadly Women	documentary	false	10fast	https://dai.google.com/ssai/event/7ysI2XVSS_G3PH-QX2qikQ/master.m3u8	-
+Fast-78607642925e5e26.au	Haunt TV	entertainment	false	ssungaus	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01446-blueantmediacan-haunttvaussam-samsungau/playlist.m3u8	-
+Fast-78607642925e5e26.au	Haunt TV	entertainment	false	fetchtv	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01446-blueantmediacan-haunttvaustralia-fetchtvau/playlist.m3u8	-
+Fast-1f2f504c5dfd1e6f.au	INTER 24/7	entertainment	false	aulg	https://amg27604-amg27604c1-amgplt0049.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg27604-amg27604c1-amgplt0049/playlist.m3u8	-
+Fast-76742bbc0870959d.au	INWONDER	entertainment	false	ssungaus	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00861-terninternation-inwonder-samsungau/playlist.m3u8	-
+Fast-5e8fa4750b47e228.au	Moviesphere	movies	false	ssungaus	https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00353-lionsgatefilmsi-moviesphereaus-samsungau/playlist.m3u8	-
+Fast-1eca3c677bdf33b2.au	Naturetime	outdoor	false	fetchtv	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00090-blueantllc-lovenatureau-fetchtvau/playlist.m3u8	-
+Fast-5b854bbe35e16711.au	PowerNation	entertainment	false	ssungaus	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01258-raycomsports-powernationau-samsungau/playlist.m3u8	-
+Fast-3d2747e20f07c936.au	The Graham Norton Show	entertainment	false	10fast	https://dai.google.com/ssai/event/WazfGj4sR_2eMpzIi6CdhQ/master.m3u8	-
+Fast-926d0d3b1b9a04b9.be	FUEL TV	entertainment	false	belg	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01074-fueltv-fueltvemeafr-lgbe/playlist.m3u8	-
+Fast-51cfe6973ad30dd8.be	La Maison France 5	entertainment	false	rakuten_be	https://amg02362-amg02362c1-amgplt0165.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg02362-amg02362c1-amgplt0165/playlist.m3u8	-
+Fast-5388af217d04e970.be	Merhaba Séries Arabes	series	false	rakuten_be	https://amg02631-amg02631c3-amgplt0145.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg02631-amg02631c3-amgplt0145/playlist.m3u8	-
+Fast-02efd6dfcf4473c1.be	Motus La Chaîne	entertainment	false	rakuten_be	https://fastmedia-motuslachaine-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-fastmedia-motuslachaine-rakuten/CDN/playlist.m3u8	-
+Fast-eb4b188e58ab1c3a.be	MyTime Movie Network	movies	false	rakuten_be	https://mytimemoviefrance-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-mytimemovienetworkfrance/CDN/master.m3u8	-
+Fast-78f0b0821150a934.be	NatureTime	outdoor	false	rakuten_be	https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-bamusa-natureemea-fra-rakuten/CDN/master.m3u8	-
+Fast-11612c1633f97e52.br	40gtv	general	false	redeitv	https://40gtv-aovivo.nuvemplay.live/hls/stream.m3u8	-
+Fast-dbbd74ee11b7b97c.br	7tvs	general	false	redeitv	https://Stmv1.samcast.com.br/beatpapo/beatpapo/playlist.m3u8	-
+Fast-912a854719ddd99a.br	Acelerados	entertainment	false	brlg	https://b25a2627.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEctYnJfQWNlbGVyYWRvc19ITFM/master.m3u8	-
+Fast-6881aa8fdd46e5f9.br	AG Tv	general	false	soultv	https://video01.brascast.com/grezzana1839/grezzana1839/playlist.m3u8	-
+Fast-7a7a022f372d9aa3.br	AGITOMAX Channel	general	false	redeitv	https://stmv2.samcast.com.br/agitomax/agitomax/playlist.m3u8	-
+AlphaChannel.br	Alpha Channel	general	false	redeitv	https://isaocorp.cloudecast.com/alphachannel/index.m3u8	-
+Fast-b94a2b6173c31634.br	Astraltv	general	false	redeitv	https://isaocorp.cloudecast.com/astraltv/index.m3u8	-
+Fast-b94a2b6173c31634.br	Astraltv	general	false	local_br3	https://isaocorp.cloudecast.com/astraltv/tracks-v1a1/mono.m3u8	-
+Fast-a5a01aa4240b30a3.br	Atitude New	general	false	soultv	https://stmv1.transmissaodigital.com/tvatitudenew/tvatitudenew/playlist.m3u8	-
+BMCNews.br	BM&C News	news	false	moviearkbr	https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/8887808ea3454f8ab4a529620ad0c3c2/playlist.m3u8	-
+Fast-4eda12b9e324a030.br	BR IN TV	general	false	moviearkbr	https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/8a2baad7fe6d477da96c2d160185f86f/playlist.m3u8	-
+Fast-183bacc95ab4d5fc.br	BTTV - Brazilian Times TV	general	false	redeitv	https://braziliantimes.nuvemplay.live/hls/stream.m3u8	-
+Fast-3dba78c4e8533ec1.br	Caras TV	lifestyle	false	ssungbra	https://dfr80qz435crc.cloudfront.net/IJKL/Amagi/Caras/CarasTV_BR/CarasTV.m3u8	-
+Fast-b57e90662fd95a34.br	Caravana Play	general	false	redeitv	https://stmv2.voxtvhd.com.br/keynni6990/keynni6990/playlist.m3u8	-
+Fast-5026b2cdc6f40074.br	Casa Gamela	general	false	redeitv	https://stmv3.voxtvhd.com.br/tvgamela/tvgamela/playlist.m3u8	-
+Fast-2bda8b264523fd8c.br	CBTV PLAY	general	false	redeitv	https://stmv2.samcast.com.br/carla7379/carla7379/playlist.m3u8	-
+Fast-a875358ab32288ca.br	CinEspanto	general	false	moviearkbr	https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/cda1dd579f4c4beea6fc1c6a0064d807/playlist.m3u8	-
+Fast-6eaa3b22aa950162.br	Cultne.tv	entertainment	false	ssungbra	https://cc-wn1j3f2wnu5lr.akamaized.net/manifest.m3u8	-
+Fast-0f5cb8f0d9f28f07.br	Extremo Oriental TV	general	false	redeitv	https://video05.logicahost.com.br/extremotv/extremotv/playlist.m3u8	-
+Fast-65dee9924ba6baac.br	F. Kids Network	kids	false	redeitv	https://stmv2.srvif.com/emlsilva/emlsilva/playlist.m3u8	-
+Fast-a49bce6b7ccfd7c5.br	Farol TV	general	false	redeitv	https://video05.logicahost.com.br/tvpontadoseixas/tvpontadoseixas/playlist.m3u8	-
+Fast-df8d812eecf63418.br	Film Plus Action	movies	false	moviearkbr	https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/3454e59a9e684ebfa9efc1a3feb15bb7/playlist.m3u8	-
+Fast-f3bb90f722e0c5c3.br	GPTV	entertainment	false	moviearkbr	https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/f9013dd0c45e4de4b1ec4401dca8324c/playlist.m3u8	-
+Fast-79f117dee6d5cdea.br	JOVEM TOTAL TV DIGITAL	general	false	redeitv	https://stmv1.liveplushd.com.br/jovemtotaltv/jovemtotaltv/playlist.m3u8	-
+Fast-5f0ee36cdd3cc2cd.br	Já Viu TV	general	false	redeitv	https://stmv5.samcast.com.br/val4355/val4355/playlist.m3u8	-
+Fast-3c1d782fa39eb201.br	K-Vibe	music	false	brlg	https://amg30822-amg30822c1-amgplt0026.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg30822-amg30822c1-amgplt0026/playlist.m3u8	-
+Fast-b1781eb7d9d54ea1.br	Kids Mais	kids	false	soultv	https://stmv1.transmissaodigital.com/tvkidmais/tvkidmais/playlist.m3u8	-
+Fast-8ebf49319c905fb0.br	Kwai	general	false	moviearkbr	https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/8bde4229168445ac901ead9a37fcc117/playlist.m3u8	-
+Fast-c5b39004003a631e.br	LUCAS TV	general	false	olhosnatv	https://stmv1.srvif.com/lucastv/lucastv/playlist.m3u8	-
+Fast-8e9fbd17416c1df1.br	Luxe Fireplace Vibes	relax	false	ssungbra	https://cc-6cs96sqhen1kk.akamaized.net/mt/samsungtv/973/hls/master/playlist.m3u8	-
+Fast-a0b61963facc3585.br	Metropoles	general	false	moviearkbr	https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/4c72cfc6aeba40e1a41e9f2ca0885131/playlist.m3u8	-
+Fast-b50524bee5a4ba65.br	Ministério Infantil TV - MITV (Kids)	kids	false	redeitv	https://stmv4.voxtvhd.com.br/1990/1990/playlist.m3u8	-
+Fast-0a7956b5047f435b.br	MJR TV	general	false	redeitv	https://Stmv1.samcast.com.br/migueljunior2043/migueljunior2043/playlist.m3u8	-
+Pluto-63eba189c111bc0008ff59c5.br	Moranguinho	kids	false	moviearkbr	https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/15d2d4a8f740492cb0f81cbb1feb5123/playlist.m3u8	-
+Fast-fa1e31be392930f2.br	Mr Bean Live Action	kids	false	ssungbra	https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/Banijay/MrBeanLiveAction_BR/MrBeanLiveAction.m3u8	-
+Fast-3d2ecad15f5c0727.br	NERY TV	general	false	redeitv	https://stmv8.samcast.com.br/neryfm/neryfm/playlist.m3u8	-
+Fast-3e0845e8bd3d7ea3.br	Nova Tvi Petrópolis	general	false	redeitv	https://stmv8.samcast.com.br/novatvi2098/novatvi2098/playlist.m3u8	-
+Fast-bf384b89840fdfa6.br	Novelíssima	series	false	moviearkbr	https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/12d72d1a2d184982808da4e7dc859aed/playlist.m3u8	-
+Fast-c6cda4bcaad2e076.br	Oriundi TV	general	false	redeitv	https://stmv5.samcast.com.br/oriunditv/oriunditv/playlist.m3u8	-
+Pluto-68b88ae1943f6fb1fb2ad749.br	Os Smurfs	kids	false	moviearkbr	https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/6a4625d4aba16f4fd4dba021/bunnycontent_main.m3u8	-
+Fast-8b444cb94906fe1f.br	OTAKU SIGN TV	general	false	olhosnatv	https://stmv1.srvif.com/anime/anime/playlist.m3u8	-
+PlayTV.br	Play TV	other	false	local_br3	https://isaocorp.cloudecast.com/playtv/tracks-v1a1/mono.m3u8	-
+PlayTV.br	Play TV	other	false	moviearkbr	https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/766a8419066b439d96b7895f14bf0271/playlist.m3u8	-
+Fast-9d0b2c5af9bedea3.br	PlayTV horse	general	false	redeitv	https://video04.logicahost.com.br/playtvhorse/playtvhorse/playlist.m3u8	-
+Fast-0dafc19f775768ec.br	Pod Pah TV	general	false	moviearkbr	https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/955191be303b495281b2d8611a086dbb/playlist.m3u8	-
+Fast-b2aaa616b27c48db.br	POLIDORO TV São Paulo	general	false	redeitv	https://srv5.zcast.com.br/yeeaah/yeeaah/playlist.m3u8	-
+Fast-06b6c4e259f17c7f.br	Q Tal Channel	general	false	soultv	https://stmv1.transmissaodigital.com/qtalchannel/qtalchannel/playlist.m3u8	-
+Fast-ac832f6f1af56594.br	Quixeramobim TV	general	false	redeitv	https://srv4.zcast.com.br/flavio2481/flavio2481/playlist.m3u8	-
+RecordNews.br	Record News	news	false	ssungbra	https://cc-dozswt8rxfksa.akamaized.net/rnw/rn/rnw_rn_h265.m3u8	-
+RecordNews.br	Record News	news	false	soultv	https://rnw-rn-soultv.otteravision.com/rnw/rn/rnw_rn.m3u8	-
+Fast-339c4527ff9fa8c5.br	Record TV (PB)	general	false	local_br3	https://video07.logicahost.com.br/portaldatropical/portaldatropical/playlist.m3u8	-
+Fast-2d5e555e4068ce92.br	Rede ISTV	general	false	redeitv	https://video10.logicahost.com.br/redeistv/redeistv/playlist.m3u8	-
+Fast-25d03959f482ab0f.br	Rede SDP TV	general	false	soultv	https://video01.brascast.com/rede8652/rede8652/playlist.m3u8	-
+RedeSeculo21.br	Rede Seculo 21	religious	false	local_br3	https://cdn.live.br1.jmvstream.com/w/LVW-19954/LVW19954_V2nXt9iI2m/playlist.m3u8	-
+Fast-f51310b5cef08ed1.br	REDE ULTRA TV	general	false	redeitv	https://stmv8.samcast.com.br/jcbrasil7363/jcbrasil7363/playlist.m3u8	-
+Fast-1ce1a5ad456b8448.br	REDE UTV BRASIL	entertainment	false	soultv	https://utvsoultv.acessaradios.com.br/utvsoultv/utvsoultv.stream/playlist.m3u8	-
+RedeVida.br	Rede Vida	religious	false	local_br3	https://d12e4o88jd8gex.cloudfront.net/out/v1/cea3de0b76ac4e82ab8ee0fd3f17ce12/index_1.m3u8	-
+RedeVida.br	Rede Vida	religious	false	ssungbra	https://dfr80qz435crc.cloudfront.net/QRST/Amagi/Redevida/Redevida_BR/Redevida.m3u8	-
+RedeVida.br	Rede Vida	religious	false	moviearkbr	https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/a7f6ea652c00490db36a50c8a6ef9e7f/playlist.m3u8	-
+Fast-9d5a7ebf700901d6.br	REDE VIVAX TV	general	false	redeitv	https://stmv2.samcast.com.br/marcus8647/marcus8647/playlist.m3u8	-
+Fast-42eae62615dcbed1.br	REVIVA TV	music	false	olhosnatv	https://stmv.webtvninjas.com.br/webtvni1/webtvni1/playlist.m3u8	-
+Fast-baa2ef60d5811fb3.br	Romance Channel	general	false	moviearkbr	https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/3f5318807c544310b8a422251ea1afaa/playlist.m3u8	-
+Fast-283abd91e8e3e0cd.br	RS Play	general	false	redeitv	https://tv03.zas.media:1936/rsplay/rsplay/playlist.m3u8	-
+Fast-2272cc1dc21efb20.br	Runtime Familia	general	false	moviearkbr	https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/3ada6fb1fe464ae5aa5b8b60ae285c73/playlist.m3u8	-
+Fast-7af534b32ce27a96.br	Runtime TV E Filmes	movies	false	ssungbra	https://d3vx6kwn4pkd9t.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fj2q06aizeppd-prod/run/rt_br/rt_br.m3u8	-
+Fast-99f1850abfb9d5e7.br	SBT Cidade Verde Picos (PI)	general	false	local_br3	https://stmv1.transmissaodigital.com/tvcidadeverde/tvcidadeverde/playlist.m3u8	-
+Fast-8e4c357e48c03ddb.br	Summit TV	general	false	redeitv	https://stmv2.samcast.com.br/canalsummittv/canalsummittv/playlist.m3u8	-
+Fast-ff3deab4e3c515e2.br	Tastemade	cooking	false	ssungbra	https://dfr80qz435crc.cloudfront.net/IJKL/Amagi/Tastemade/Tastemade_BR/Tastemade.m3u8	-
+Pluto-68b88821e542386ab0bf5bef.br	Tastemade Casa	lifestyle	false	ssungbra	https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/Tastemade/TastemadeHome_BR/TastemadeHome.m3u8	-
+Pluto-68b8875777201ec428d9eaa5.br	Tastemade Viagem	travel	false	moviearkbr	https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/5d9c1ecd70034b688282e25cad84a384/playlist.m3u8	-
+Fast-e236e21a323cbecc.br	Toon Goggles	animation	false	tclbr	https://tg-tg-br.otteravision.com/tg/tg_br_h265/tg_br_h265.m3u8	-
+Fast-e5b045a6ee394a40.br	Toon Goggles Brasil	kids	false	moviearkbr	https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/pipAd/f0b823ee756a475d96c661596195e21e/playlist.m3u8	-
+Fast-2c6744e5200cc21a.br	TOP MIX TV FILMES GOSPEL	religious	false	redeitv	https://video01.logicahost.com.br/topmixtvfilmes/topmixtvfilmes/playlist.m3u8	-
+Fast-6b77ad96be6ba15b.br	Topa ou Não Topa EUA	entertainment	false	ssungbra	https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/Banijay/DealOrNoDeal_BR/DealOrNoDeal.m3u8	-
+Fast-29f8f5665dddfb7f.br	TOPMIXTV	entertainment	false	redeitv	https://video01.logicahost.com.br/topmixtvgospel01/topmixtvgospel01/playlist.m3u8	-
+Fast-818a32086c898d09.br	Trace Brazil	music	false	tclbr	https://amg00520-tcl-tracebrazuca-tcl-u9wpp.amagi.tv/playlist.m3u8	-
+Fast-7ff5f66c78045614.br	Trace Sport Stars	sports	false	brlg	https://tracetv-tracesportsstar-lgbr.amagi.tv/hls/amagi_hls_data_tracetvAA-trace-sportstars-lg-br/CDN/master.m3u8	-
+Fast-f490142ec51282a3.br	Tv Adorador Gospel	religious	false	redeitv	https://stmv1.voxtvhd.com.br/tvadoradorgospel/tvadoradorgospel/playlist.m3u8	-
+Fast-a4f7bf1e15072b8c.br	TV Brasil Hits	music	false	redeitv	https://video01.logicahost.com.br/brasilhits/brasilhits/playlist.m3u8	-
+Fast-e41fa3818ba8791f.br	TV CHANNEL NETWORK	general	false	olhosnatv	https://tvchannel.tvr.ovh/video28392/video28392/playlist.m3u8	-
+TVCultura.br	TV Cultura	other	false	local_br3	https://5b33b873179a2.streamlock.net:1443/live/livestream/playlist.m3u8	-
+Fast-254f3f68cb3eed77.br	TV EXPLOSÃO	general	false	redeitv	https://stmv1.liveplushd.com.br/tvexplosaofm/tvexplosaofm/playlist.m3u8	-
+Fast-4364bafbcc5a32a4.br	TV EXPLOSÃOFM MUSICAL	music	false	redeitv	https://srv3.zcast.com.br/edson6164/edson6164/playlist.m3u8	-
+Fast-6a464087147270a6.br	TV Folha do Campo	general	false	soultv	https://stmv1.transmissaodigital.com/folha-do-campo/folha-do-campo/playlist.m3u8	-
+Fast-d0bfdbde34ab49eb.br	TV Gallo Jaicos (PI)	general	false	local_br3	https://5c483b9d1019c.streamlock.net/8202/8202/playlist-480p.m3u8	-
+Fast-615df78d80802c53.br	TV IMJC	general	false	redeitv	https://stmv7.voxtvhd.com.br/tvimjc/tvimjc/playlist.m3u8	-
+Fast-abcce72635473283.br	TV Itaipuaçu	general	false	redeitv	https://stmv5.samcast.com.br/jorgerobertorodriguescardoso1832/jorgerobertorodriguescardoso1832/playlist.m3u8	-
+Fast-5dfce724ec2af818.br	TV Itapetinga SP	general	false	redeitv	https://Stmv1.samcast.com.br/eroaldo15634/eroaldo15634/playlist.m3u8	-
+Fast-d6099ff3aacccbf4.br	Tv Londres	general	false	soultv	https://cdn.tvlondres.com/8744_push_3653_001/05a4e5d3c1769a61f8350e4fc677a4a5.sdp/playlist.m3u8	-
+Fast-123d2724c6edc8f6.br	TV Manancial	general	false	redeitv	https://srv4.zcast.com.br/flavio8792/flavio8792/playlist.m3u8	-
+Fast-fc5cac5e809c946f.br	TV MARCHETI	general	false	redeitv	https://Stmv1.samcast.com.br/junior4319/junior4319/playlist.m3u8	-
+Fast-a01bc6e7d3ca0d90.br	Tv metropole guaiuba	general	false	redeitv	https://stmv3.webtvninjas.com.br/tvguaiuba/tvguaiuba/playlist.m3u8	-
+Fast-81920653362c9bf1.br	Tv metropole Sobral 46.1	general	false	redeitv	https://stmv4.voxtvhd.com.br/tvmetropolesobral/tvmetropolesobral/playlist.m3u8	-
+Fast-d3ed00e548444eb1.br	Tv Mogiana	general	false	soultv	https://a.cdni.live/mogianaonline4773/mogianaonline4773/playlist.m3u8	-
+Fast-994af885947961dc.br	TV NBT (Rede NGT PA)	general	false	olhosnatv	https://stmv2.srvif.com/nortebrtv/nortebrtv/playlist.m3u8	-
+Fast-a8ab06434e3df6c0.br	Tv nova juarez canal 2	general	false	redeitv	https://stmv2.webtvninjas.com.br/tvnovajuarez/tvnovajuarez/playlist.m3u8	-
+Fast-af7b654da80fc86a.br	TV ONE (TV Meio Norte PA)	general	false	olhosnatv	https://video02.logicahost.com.br/tvone/tvone/playlist.m3u8	-
+Fast-8c15cb6b5f8c3ff5.br	TV Paradise	general	false	redeitv	https://stmv5.samcast.com.br/marcos3057/marcos3057/playlist.m3u8	-
+Fast-30e874e0cf20efcc.br	TV POMPEIA	general	false	olhosnatv	https://stmv1.srvif.com/ferrera/ferrera/playlist.m3u8	-
+Fast-bfab93f682044586.br	TV Rio Madeira	general	false	redeitv	https://stmv1.srvif.com/tvriomadeira/tvriomadeira/playlist.m3u8	-
+Fast-82c6540967d51825.br	TV TVR	general	false	redeitv	https://stmv1.voxtvhd.com.br/4430/4430/playlist.m3u8	-
+TVUniversal.br	TV Universal	religious	false	redeitv	https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/chunklist_a28199d1-7c29-459d-a498-993be08420ef.m3u8	-
+Fast-5d585bf32158d9cb.br	TV WEB SÃO LUIS CANOAS RS	general	false	olhosnatv	https://stmv1.samcast.com.br/enei9364/enei9364/playlist.m3u8	-
+Fast-b3c98189e284a1cd.br	TVCOM	general	false	redeitv	https://video01.logicahost.com.br/tvcomsantos/tvcomsantos/playlist.m3u8	-
+Fast-4732ea638ae0cfad.br	TVL News (PI)	news	false	local_br3	https://cdn-luzilandi-10589.ciclano.io:1443/luzilandi-10589/luzilandi-10589/playlist.m3u8	-
+TVNBN.br	TVNBN	general	false	redeitv	https://cdn.live.br1.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8	-
+Fast-413f415e0007ba03.br	tvPBC18	general	false	redeitv	https://stmv2.samcast.com.br/adao6116/adao6116/playlist.m3u8	-
+Fast-ec7978d09965764a.br	tvportalweb	general	false	redeitv	https://stmv.webtvninjas.com.br/tvportalweb/tvportalweb/playlist.m3u8	-
+Fast-3da04fab6ae30d37.br	TVT News	news	false	ssungbra	https://pb-k6qlbl6pc1xqh.akamaized.net/TVTNews.m3u8	-
+Fast-7181794676a11481.br	Ubisoft	general	false	tclbr	https://ubl-ut.otteravision.com/ubl/ut/ut.m3u8	-
+Fast-95b663562b8e4e21.br	Ubisoft TV	entertainment	false	ssungbra	https://ubl-ut-samsung.otteravision.com/ubl/ut/ut.m3u8	-
+Fast-f4eec20340f009f9.br	UNO TV	general	false	redeitv	https://unotvstreaming.nuvemplay.live/hls/stream.m3u8	-
+Fast-1c4054cdb6915f9a.br	VGSTV	general	false	redeitv	https://maystreaming.cloudecast.com/vgstv/tracks-v1a1/mono.m3u8	-
+Fast-d51a7a4df9c1623f.br	Viva Vida	general	false	redeitv	https://stmv1.srvif.com/vivavida/vivavida/playlist.m3u8	-
+Fast-187049b643d64664.br	W1WEBTV	general	false	redeitv	https://stmv5.samcast.com.br/oscarwagnerdesouza1083/oscarwagnerdesouza1083/playlist.m3u8	-
+Fast-57a932e27052f062.br	WebTv Familia de Jesus	religious	false	redeitv	https://stmv1.srvif.com/tvadorando/tvadorando/playlist.m3u8	-
+Fast-012aa97d5bccb834.br	Western Bound em Portugês	general	false	moviearkbr	https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/f5db557dc5ea4552bb723690a52f5aee/playlist.m3u8	-
+Fast-892c958eca1bbe0e.br	WhE Play+	general	false	moviearkbr	https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/84a345ae6e80499785a186a705b40792/playlist.m3u8	-
+Xsports.br	Xsports	sports	false	moviearkbr	https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/bd3a464ef79742bc9a6e0266c0ceb668/playlist.m3u8	-
+Fast-d9b78aff55a29b6f.br	YTN	general	false	brlg	https://amg01614-amg01614c1-amgplt0026.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg01614-amg01614c1-amgplt0026/playlist.m3u8	-
+Fast-415cc261515d0246.br	Zenlife by Stingray	music	false	ssungbra	https://lotus.stingray.com/manifest/zenlife-zen001-montreal/samsungbr/master.m3u8	-
+Fast-52e41436b63486ee.ca	Global News National (Global-24/7)	news	false	wildca	https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/.m3u8	-
+Fast-0d3f1184feab7dee.ca	GREAT Comedy	comedy	false	calg	https://2343c7b5bd9b4005b375994e614bbbf1.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/Linear-1648-GREAT-COMEDY-LG_CA/playlist.m3u8	-
+Fast-3649946e583ae5db.ca	The Shield - Rescue Me	entertainment	false	calg	https://4f2478d280b14271ae17f6bd0575ac30.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1718-Rescue-Me-The-Shield-LG_CA/playlist.m3u8	-
+Fast-bd591c23977e7e47.ch	Il Sole 24 Ore TV	entertainment	false	rakuten_ch	https://amg14891-amg14891c8-amgplt0165.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg14891-amg14891c8-amgplt0165/playlist.m3u8	-
+Fast-34b59afb71c815a2.ch	INTER 24/7	sports	false	chlg	https://amg27604-amg27604c1-amgplt0038.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg27604-amg27604c1-amgplt0038/playlist.m3u8	-
+Fast-0e343e218e3b3086.ch	Spooks (MI-5)	entertainment	false	chlg	https://amg00627-banijay-amg00627c46-lg-ch-8292.playouts.now.amagi.tv/playlist/amg00627-banijayfast-spooksmi5ger-lgch/playlist.m3u8	-
+Fast-7ebff44cbd505742.ch	Vevo Pop	music	false	rakuten_ch	https://amg00056-amg00056c7-rakuten-ch-6786.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopde-rakutench/playlist.m3u8	-
+Fast-7b7832bf3e0d6264.ch	Vevo Schlager Pop	music	false	rakuten_ch	https://amg00056-amg00056c15-rakuten-ch-6788.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevoschlagerpop-rakutench/playlist.m3u8	-
+WaterBear.ch	WaterBear	documentary	false	chlg	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01415-waterbearnetwor-waterbear-lgch/playlist.m3u8	-
+Fast-8e15eb070af4550c.cl	Daystar Espanol	entertainment	false	cllg	https://amg22111-amg22111c1-amgplt0045.playout.now3.amagi.tv/smarttv/64wj6m6d8/playlist_cmaf.m3u8	-
+Fast-ab0e321aa30450f7.cl	INTER 24/7	entertainment	false	cllg	https://amg27604-amg27604c1-amgplt0045.playout.now3.amagi.tv/playlist/amg27604-amg27604c1-amgplt0045/playlist.m3u8	-
+Fast-1fc4d848980f1c52.cl	WildEarth	outdoor	false	cllg	https://wildearth-lg-cl.amagi.tv/hls/amagi_hls_data_wildearth-wildearth-lg-cl/CDN/master.m3u8	-
+Fast-3bfc8780f43070be.co	Daystar Espanol	general	false	colg	https://amg22111-amg22111c1-amgplt0048.playout.now3.amagi.tv/smarttv/64wj6m6d8/playlist_cmaf.m3u8	-
+Fast-c2255ce3b7189261.co	WildEarth	general	false	colg	https://wildearth-lg-co.amagi.tv/hls/amagi_hls_data_wildearth-wildearth-lg-co/CDN/master.m3u8	-
+BRT1.cy	BRT 1	other	false	discev	https://edge.kuzeykibrissmart.tv/brt1hd/bant1/playlist.m3u8	-
+CurrentTimeTV.cz	Current Time TV	news	false	local_es1	https://rferl-ingest.akamaized.net/hls/live/2121657/tvmc05/playlist.m3u8	-
+AlexBerlin.de	Alex Berlin	other	false	local_de1	https://alex-stream.rosebud-media.de/live/alexlivetv40.smil/playlist.m3u8	-
+Fast-f330bf7b2b5a950a.de	ANIXE	general	false	local_de3	https://wow.anixa.tv/live/anixehd2/playlist.m3u8	-
+AnixePlus.de	Anixe +	entertainment	false	local_de3	https://wow.anixa.tv/live/anixesd/playlist.m3u8	-
+Fast-d541ee73ef72adf3.de	Euronews Deutsch	general	false	local_de3	https://cdn-euronews.akamaized.net/live/eds/euronews-de/25084/euronews-de.m3u8	-
+Fast-203af985d4ac89c8.de	MediaShop Meine Einkaufswelt	news	false	local_de3	https://stream01.welocal.stream/stream/fhd-meine-einkaufswelt_501/ngrp:stream_all/playlist.m3u8	-
+Fast-18378f1c2c26c972.de	NewsWorld	news	false	delg	https://amg01076-amg01076c26-lg-de-10067.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightning-newsworldgerman-lgde/playlist.m3u8	-
+NRWision.de	NRWision	education	false	local_de1	https://fms.nrwision.de/live/livestreamHD.stream_source/chunklist.m3u8	-
+Fast-efe3ac9e086252d7.de	Qwest TV	general	false	delg	https://qwest-jazz-lg.amagi.tv/hls/amagi_hls_data_qwestAAAA-qwest-jazz-lg/CDN/master.m3u8	-
+Fast-5e6f52b5bc811cc5.de	rfo Fernsehen Oberbayern	general	false	local_de3	https://stream01.welocal.stream/stream/fhd-rfo_210496/ngrp:stream_all/playlist.m3u8	-
+Fast-5241806bd83def1b.de	Spooks (MI-5)	series	false	delg	https://amg00627-banijay-amg00627c46-lg-de-8033.playouts.now.amagi.tv/playlist/amg00627-banijayfast-spooksmi5ger-lgde/playlist.m3u8	-
+Fast-31ad1eee928aaca1.de	that's ROCK	music	false	delg	https://amg01076-lightning-amg01076c3-lg-de-10358.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightning-nowrock-lgde/playlist.m3u8	-
+Fast-b8dd1ef125115d65.de	YTN	general	false	delg	https://amg01614-amg01614c1-amgplt0031.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01614-amg01614c1-amgplt0031/playlist.m3u8	-
+Fast-bb536aa5aa1c23aa.dk	China Travel	travel	false	rakuten_dk	https://amg01314-cgtn-amg01314c7-rakuten-gb-10206.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01314-cgtn-cgtnchinatravel-rakutengb/playlist.m3u8	-
+Fast-14aeea58552f8a1f.dk	Deadly Women	documentary	false	rakuten_dk	https://amg00627-amg00627c53-amgplt0018.playout.now3.amagi.tv/ts-us-w2-n2/playlist/amg00627-amg00627c53-amgplt0018/playlist.m3u8	-
+Fast-3d4e2797b8eb97f9.dk	FUEL TV	entertainment	false	dklg	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01074-fueltv-fueltvemeaen-lgdk/playlist.m3u8	-
+Fast-929dee342094f0d4.dk	History Hit	documentary	false	rakuten_dk	https://lds-timeline-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lds-timeline-rakuten/CDN/master.m3u8	-
+Fast-24a6a9826872a730.dk	Homeful	lifestyle	false	rakuten_dk	https://amg00090-amg00090c4-rakuten-gb-2806.playouts.now.amagi.tv/playlist/amg00090-blueantfast-homefulworldwide-rakutenuk/playlist.m3u8	-
+Fast-e248981d886a415b.dk	Inazuma Eleven	kids	false	dklg	https://amg01821-amg01821c92-amgplt0035.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01821-amg01821c92-amgplt0035/playlist.m3u8	-
+Fast-afdf9d3e9e8114d0.dk	InTravel	travel	false	rakuten_dk	https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist/amg00861-terninternationalfast-intravelsamsunguk-rakutenuk/playlist.m3u8	-
+Fast-5f64b70d42712c53.dk	Live PD Presents	entertainment	false	dklg	https://amg26277-amg26277c11-lg-dk-11476.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg26277-aeusainternational-livepdpresentssubfeedint-lgdk/playlist.m3u8	-
+Fast-2c5c88f91ef03f5c.dk	Love Pets	outdoor	false	rakuten_dk	https://blueskyent-lovepetsemea-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-blueskyent-lovepetsemea-rakuten/CDN/master.m3u8	-
+Fast-6e042c84c7c24daa.dk	Mythbusters	documentary	false	rakuten_dk	https://amg00627-amg00627c14-rakuten-uk-4802.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mythbusters-rakutenuk/playlist.m3u8	-
+Fast-5f65a9fc337a89bc.dk	MyTime Movie Network	movies	false	rakuten_dk	https://appletree-mytimeuk-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-mytime-uk-rakuten/CDN/master.m3u8	-
+Fast-61a08b6b4419fb05.dk	Red Bull TV	sports	false	dklg	https://e7e3b00592d54491bc8db7a057d6a3ed.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/Linear-641-WORB-EU-EN-FAST-LG_NL/641/lgtv/hls/master/playlist.m3u8	-
+Fast-97b98968bdac326f.dk	that's ROCK	music	false	dklg	https://amg01076-lightning-amg01076c3-lg-dk-10362.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightning-nowrock-lgdk/playlist.m3u8	-
+Fast-d77a4827f3ae6112.dk	The Osbournes	entertainment	false	rakuten_dk	https://amg00627-amg00627c6-rakuten-gb-7636.playouts.now.amagi.tv/playlist/amg00627-banijayfast-osbournes-rakutengb/playlist.m3u8	-
+Fast-95bcaea3774e7fa0.dk	Tipping Point	entertainment	false	rakuten_dk	https://amg00627-amg00627c38-rakuten-gb-9515.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00627-banijayfast-tippingpoint-rakutengb/playlist.m3u8	-
+Fast-8879ac2c40f43a5b.dk	Top Gear	auto	false	rakuten_dk	https://amg00793-amg00793c46-rakuten-dk-5553.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-topgeardenmark-rakutendk/playlist.m3u8	-
+Fast-f5f3ea2fb28db599.dk	Waterbear	entertainment	false	rakuten_dk	https://waterbear-waterbear-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-waterbear-waterbear-rakuten/CDN/master.m3u8	-
+Fast-2164f7fb795fca19.dk	Youlook Fame	entertainment	false	rakuten_dk	https://amg00406-amg00406c4-amgplt0167.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00406-amg00406c4-amgplt0167/playlist.m3u8	-
+Fast-5f48d8fdb3ef46f1.es	7TV Almería	general	false	local_es1	https://streaming004.gestec-video.com/hls/7TVALMERIA.m3u8	-
+Fast-f91c5981e402bf87.es	7TV Huelva	general	false	local_es1	https://streaming004.gestec-video.com/hls/regional.m3u8	-
+Fast-5524d79bba6958ca.es	8TV Chiclana	entertainment	false	local_es1	https://s.emisoras.tv:8081/chiclana/index.m3u8	-
+CineFriki.es	Cine Friki	movies	false	rakuten_es	https://zylo-cinefriki-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-zylo-cinefriki-rakuten/CDN/master.m3u8	-
+Fast-643259891d1afeb0.es	CNN en Español	news	false	eslg	https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist/amg00803-cnnfastinternational-cnnesponal-lges/playlist.m3u8	-
+Fast-3df7fb461c3036de.es	Corenta anos da TVG	entertainment	false	local_es1	https://crtvg-40-anos-crtvg-schlive.flumotion.cloud/crtvglive/smil:channel9PRG.smil/playlist.m3u8	-
+Rakuten-7ede3d0d7df0ff05.es	Crímenes Reales	documentary	false	rakuten_es	https://amg01796-amg01796c13-rakuten-gb-6739.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-crimenesreales-rakutengb/playlist.m3u8	-
+Fast-667e53f4469ac862.es	De Laredu Lin TV	entertainment	false	local_es1	https://eu1.servers10.com:8081/8034/index.m3u8	-
+Fast-41599258d4a4cff7.es	Ecclesia COPE	religious	false	local_es1	https://cope-religion-video.flumotion.com/playlist.m3u8	-
+Fast-43ca5149b87c1885.es	Futsalmafer.tv	sports	false	local_es1	https://play.agenciastreaming.com:8081/futsalmafertv/index.m3u8	-
+Rakuten-fdb5abb7263b9e3c.es	Ideas en 5 minutos	entertainment	false	rakuten_es	https://soul-5mincraftspa-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-soul-5mincraftspanish-rakuten/CDN/master.m3u8	-
+Fast-a04d182c67ea7700.es	INTER 24/7	sports	false	eslg	https://amg27604-amg27604c1-amgplt0032.playout.now3.amagi.tv/playlist/amg27604-amg27604c1-amgplt0032/playlist.m3u8	-
+Fast-b976583403c16884.es	Intercomarcal TV	general	false	local_es1	https://streamingtvi.gestec-video.com/hls/tvixa3.m3u8	-
+Fast-637ffaf8dac963ef.es	RTV Diocesana Toledo	religious	false	local_es1	https://live.emitstream.com/hls/5i3pxfuz4az356yu22ij/master.m3u8	-
+Fast-1296b78df4f0477e.es	RTV Mogán	entertainment	false	local_es1	https://cloudvideo.servers10.com:8081/8028/index.m3u8	-
+Fast-5052ab1945634eb9.es	The Blacklist	entertainment	false	eslg	https://1dfea75886204fab8bf04fd55403aaa2.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-834-ES-SONYONETHEBLACKLIST-LG_ES/playlist.m3u8	-
+Fast-8731cab1b6fba1ff.fi	ABC Factual Australia	entertainment	false	filg	https://amg00672-amg00672c8-amgplt0043.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00672-amg00672c8-amgplt0043/playlist.m3u8	-
+Rakuten-6f3f43b1e9060b65.fi	Come Dine With Me	cooking	false	filg	https://amg00654-itv-amg00654c2-lg-poland-11633.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00654-itvstudiosfast-comedinewithmeukglobal-lgpoland/playlist.m3u8	-
+Fast-53402d0701f110d8.fi	Live PD Presents	entertainment	false	filg	https://amg26277-amg26277c11-lg-fi-11477.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg26277-aeusainternational-livepdpresentssubfeedint-lgfi/playlist.m3u8	-
+Fast-41737a9d783a299f.fr	Rookie Blue	series	false	rakuten_fr	https://amg00353-amg00353c47-rakuten-us-8850.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-rookiebluefrench-rakutenus/playlist.m3u8	-
+Fast-7498c34f13a27041.fr	Top Gear	sports	false	rakuten_fr	https://amg00793-amg00793c45-rakuten-fr-5539.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-topgearfrance-rakutenfr/playlist.m3u8	-
+Fast-e781cbfd09cf9811.fr	YTN	entertainment	false	frlg	https://amg01614-amg01614c1-amgplt0030.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01614-amg01614c1-amgplt0030/playlist.m3u8	-
+TATV.id	TATV	other	false	local_id4	https://tatv.siar.us/tatv/live.sdp/playlist.m3u8	-
+Fast-db18d1faf609bd2e.ie	Daystar TV	entertainment	false	ielg	https://amg22111-amg22111c2-amgplt0037.playout.now3.amagi.tv/playlist_cmaf.m3u8	-
+Fast-e7314191e1561023.ie	DP World Tour	sports	false	rakuten_ie	https://amg12058-amg12058c7-rakuten-gb-8002.playouts.now.amagi.tv/playlist/amg12058-c15medianetworkslimitedfast-dpworldtourgolflive-rakutengb/playlist.m3u8	-
+Fast-3b79b8ae69af5cae.ie	that's ROCK	music	false	ielg	https://amg01076-lightning-amg01076c3-lg-ie-10357.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightning-nowrock-lgie/playlist.m3u8	-
+CCTVKunnamkulam.in	CCTV Kunnamkulam	entertainment	false	gnaidu	https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/playlist.m3u8	-
+Fast-7886777d17e9ca18.in	Eagle TV	general	false	local_tam	https://rtmp.bmlive.net/bms/eagletv/stream.m3u8	-
+HistoryTV18.in	History TV18	documentary	false	inlg	https://amg30820-amg30820c4-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30820-amg30820c4-amgplt0173/playlist.m3u8	-
+Fast-c7cf8ac092ee9c90.in	Jith TV	general	false	local_tam	https://sscloud7.com/live/jithtv/index.m3u8	-
+JK24x7News.in	JK 24x7 News	news	false	gnaidu	https://live.gulistannews.in/hls/jk.m3u8	-
+Fast-99232b225541559c.in	KCN TV	general	false	local_tam	https://view.rcserver.in/tmp_hls12/kcntv/index.m3u8	-
+Fast-07983aa27cdfa380.in	King TV Alangulam	general	false	local_tam	https://server.sscloud7.in/kingtv/kingtv/index.m3u8	-
+Fast-00cf7547eaf51dba.in	Nila TV	general	false	local_tam	https://live.olidigital.in/nilatv/nilatv/index.m3u8	-
+PickleballNow.in	Pickleball Now	sports	false	inlg	https://amg00790-amg00790c3-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg00790-amg00790c3-amgplt0173/playlist.m3u8	-
+SanaTV.in	Sana TV	entertainment	false	local_tam	https://galaxyott.live/hls/sanatv.m3u8	-
+Fast-1dda6bc57769be81.in	Shalini TV Tiruvannamalai	general	false	local_tam	https://ipcloud.live/shalinitv/shalinitv/index.m3u8	-
+Fast-8bec46c988e5e9ae.in	Tamil Oli TV	general	false	local_tam	https://view.rcserver.in/tmp_hls7/tamilolitv/index.m3u8	-
+ZeeTelugu.in	Zee Telugu	entertainment	false	inlg	https://amg02481-amg02481c9-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg02481-amg02481c9-amgplt0173/playlist.m3u8	-
+Fast-b55b6229f67b295e.it	Daystar TV	entertainment	false	itlg	https://amg22111-amg22111c2-amgplt0033.playout.now3.amagi.tv/playlist_cmaf.m3u8	-
+Pluto-691c5bef3a369d8f40192e71.it	Inter 24/7	sports	false	itlg	https://amg27604-amg27604c2-amgplt0033.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg27604-amg27604c2-amgplt0033/playlist.m3u8	-
+Fast-ac59733ba24ac26c.it	Motoretrò	sports	false	rakuten_it	https://amg14891-amg14891c2-amgplt0165.playout.now3.amagi.tv/playlist/amg14891-amg14891c2-amgplt0165/playlist.m3u8	-
+Fast-57056fb89859b270.it	NatureTime	outdoor	false	rakuten_it	https://amg01576-amg01576c6-rakuten-it-10716.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01576-blueantmediacanadafast-naturetimeemeaaudioita-rakutenit/playlist.m3u8	-
+Pluto-69ef55c3b80e144b55d74e36.it	That's 90s/00s	music	false	itlg	https://amg01076-amg01076c19-lg-it-10329.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightning-now90s00s-lgit/playlist.m3u8	-
+Fast-cd80a1a4f90f7eba.it	Top Gear	sports	false	rakuten_it	https://amg00793-amg00793c43-rakuten-it-5537.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-topgearitaly-rakutenit/playlist.m3u8	-
+Fast-f0ddc18f7d94e866.it	Unbeaten	entertainment	false	itlg	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00721-inverleigh-unbeaten-lgit/playlist.m3u8	-
+Fast-798bc430de3dab83.it	Vevo '90s & '00s	music	false	rakuten_it	https://amg00056-amg00056c12-rakuten-it-3240.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevo90sand00sit-rakutenit/playlist.m3u8	-
+Fast-e503e60a6296c6ab.jp	Arirang	entertainment	false	jplg	https://amg02040-lguplus-amg02040c12-lg-jp-10637.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02040-lguplus-arirang-lgjp/playlist.m3u8	-
+ArirangTV.kr	Arirang TV	news	false	local_es1	https://amdlive-ch01-g-ctnd-com.akamaized.net/arirang_1gch/smil:arirang_1gch.smil/playlist.m3u8	-
+Moldova1.md	Moldova 1	general	false	hmlendea	https://v.trm.md/static/streaming-playlists/hls/6b3b523a-6a02-444c-8129-8354bbeffbc9/master.m3u8	-
+Moldova2.md	Moldova 2	general	false	hmlendea	https://v.trm.md/static/streaming-playlists/hls/937e4e0e-7174-4fb2-a299-480e68b49ecb/master.m3u8	-
+Fast-bf9b095604a0e535.mx	Adrenalina Pura TV	entertainment	false	mxlg	https://amg00740-sofa-amg00740c11-lg-mx-8923.playouts.now.amagi.tv/playlist/amg00740-addigitalinternationalcorp-freezonespanish-lgmx/playlist.m3u8	-
+CanalOnce.mx	Canal Once	other	false	local_es1	https://vivo.canaloncelive.tv/oncedos/ngrp:pruebachunks_all/playlist.m3u8	-
+Fast-710e39a8e4d1b735.mx	INTER 24/7	entertainment	false	mxlg	https://amg27604-amg27604c1-amgplt0025.playout.now3.amagi.tv/playlist/amg27604-amg27604c1-amgplt0025/playlist.m3u8	-
+Fast-a77b74ed3c60b71c.mx	Shark Tank México	entertainment	false	mxlg	https://dnkmcn018gu0p.cloudfront.net/playlist.m3u8	-
+Fast-031b15c1c3a81a39.nl	Evolution Earth	entertainment	false	nllg	https://amg00276-aenetwork-amg00276c15-lg-nl-3757.playouts.now.amagi.tv/playlist/amg00276-aetelevisionnetworksfast-universemysteriessolvedsubfeed-lgnl/playlist.m3u8	-
+Fast-da00f65eb818c9d9.nl	Heartland	entertainment	false	rakuten_nl	https://amg00353-amg00353c54-rakuten-gb-8880.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-heartlandenglish-rakutengb/playlist.m3u8	-
+Fast-82da784d9c9311ad.nl	NewsWorld	news	false	nllg	https://amg01076-lightning-amg01076c5-lg-nl-10281.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightning-newsworld-lgnl/playlist.m3u8	-
+Fast-f7cf7d9147018fe5.nl	Rally TV	sports	false	nllg	https://1b271ebc0d4549309b7b320880c28327.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1281-RALLYTVFAST-LG_NL/1281/hls/master/playlist.m3u8	-
+Fast-a4d1e968972b5b6c.nl	that's 90s00s	entertainment	false	nllg	https://amg01076-amg01076c19-lg-nl-10333.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightning-now90s00s-lgnl/playlist.m3u8	-
+Fast-3f3c140338152965.nl	Winx Club TV	kids	false	rakuten_nl	https://amg27847-amg27847c1-amgplt0172.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg27847-amg27847c1-amgplt0172/playlist.m3u8	-
+Fast-fe9c84ff5327a94b.no	Daystar TV	entertainment	false	nolg	https://amg22111-amg22111c2-amgplt0042.playout.now3.amagi.tv/playlist_cmaf.m3u8	-
+Pluto-691ed76a9c828fb484f7c2e5.no	Inter 24/7	sports	false	nolg	https://amg27604-amg27604c1-amgplt0042.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg27604-amg27604c1-amgplt0042/playlist.m3u8	-
+Fast-22cc2278ab3d8fd9.no	News World	news	false	nolg	https://amg01076-lightning-amg01076c5-lg-no-10279.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightning-newsworld-lgno/playlist.m3u8	-
+Fast-4026bf256c8d65d9.no	Wild At Heart	outdoor	false	nolg	https://amg01487-amg01487c7-amgplt0042.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01487-amg01487c7-amgplt0042/playlist.m3u8	-
+Fast-112b27c52c21ee0f.no	Youlook Fame	entertainment	false	rakuten_no	https://amg00406-amg00406c4-amgplt0170.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00406-amg00406c4-amgplt0170/playlist.m3u8	-
+Samsung-f0742d937afa30c3.nz	Breaking News by LeadStory	news	false	ssungnz	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02703-leadstory-leadstory-samsungnz/playlist.m3u8	-
+Fast-d1987b8395525f20.nz	CGTN China Travel	travel	false	nzlg	https://amg01314-cgtn-amg01314c7-lg-nz-10875.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01314-cgtn-cgtnchinatravel-lgnz/playlist.m3u8	-
+Fast-fdfbd1c6d40a0640.nz	CNN Headlines International	news	false	nzlg	https://amg00803-amg00803c1-amgplt0401.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg00803-amg00803c1-amgplt0401/playlist.m3u8	-
+Fast-0c2311404f3a7480.nz	Fear Factor	entertainment	false	ssungnz	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00627-banijaygroup-fearfactor-samsungnz/playlist.m3u8	-
+Fast-0c805dfea1d02195.nz	FUEL TV	entertainment	false	ssungnz	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01074-fueltv-fueltvnz-samsungnz/playliist.m3u8	-
+Fast-d7d25e743cb012b9.nz	PBS Kids	kids	false	ssungnz	https://pbs2-pull-secure.akamaized.net/pbs2/stream.m3u8	-
+Fast-b6d5b07679644d94.pe	Daystar Espanol	general	false	pelg	https://amg22111-amg22111c1-amgplt0047.playout.now3.amagi.tv/smarttv/64wj6m6d8/playlist_cmaf.m3u8	-
+Fast-f30e7e43ad4d6dae.ph	Unbeaten	entertainment	false	ssungph	https://amg00721-amg00721c6-samsung-ph-7082.playouts.now.amagi.tv/playlist/amg00721-inverleigh-unbtn3row-samsungph/playlist.m3u8	-
+Fast-7a7c6da149353bc3.pl	Mr Bean Live Action	kids	false	pllg	https://amg00627-amg00627c40-lg-poland-9356.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-lgpoland/playlist.m3u8	-
+Fast-26b8bff4ac6db7da.pl	News World	news	false	pllg	https://amg01076-amg01076c5-lg-poland-10325.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightning-newsworld-lgpoland/playlist.m3u8	-
+Fast-00d925574de8e27f.pl	that's ROCK	music	false	pllg	https://amg01076-amg01076c3-lg-poland-10368.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightning-nowrock-lgpoland/playlist.m3u8	-
+Fast-48bb02e9c6db5ee6.pr	Telemundo WKAQ-TV	news	false	local_duck	https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8	-
+Fast-9590918f2429aea6.pt	WeatherSpy	weather	false	ptlg	https://96fabe66.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctcHRfV2VhdGhlclNweV9ITFM/playlist.m3u8	-
+Fast-46e6a35ac83df214.pt	wedo Big Stories	documentary	false	rakuten_pt	https://amg00735-amg00735c41-rakuten-pt-8600.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedobigstoriesportugese-rakutenpt/playlist.m3u8	-
+AlephNews.ro	Aleph News	news	false	cretzu89	https://stream-aleph.m.ro/Aleph/ngrp:Alephnewsbackup.stream_all/playlist.m3u8	-
+Digi24.ro	Digi 24	news	false	cretzu89	https://dai.google.com/linear/hls/event/OQfdjUhHSDSlb1fJVzehsQ/master.m3u8	-
+Digi24.ro	Digi 24	news	false	cretzu89	https://edge-ar.rcs-rds.ro/digi24ar/hd.m3u8	-
+Fast-66eb31a20c489d8c.ro	HD365	general	false	hmlendea	https://netstreaming.eu/hd365.m3u8	-
+InfoHD.ro	Info HD	general	false	cretzu89	https://s2.netstreaming.eu/InfoHd.m3u8	-
+Fast-89b35af4562d8316.ro	M9 TV	general	false	cretzu89	https://s2.netstreaming.eu/m9tv.m3u8	-
+RockTV.ro	Rock TV	music	false	hmlendea	https://tv.broadcasting.ro/rocktv/85c83a80-4f71-4f2d-a8d6-43f676896bcb_output_0.m3u8	-
+SensTV.ro	Sens TV	general	false	cretzu89	https://live.senstv.ro/live/senstv_360p/playlist.m3u8	-
+SuperTV.ro	Super TV	music	false	hmlendea	https://cdn.streamnet.pro/live/supertv/playlist.m3u8	-
+Fast-116941afe67efeea.ru	НТВ Неизвестная Россия	documentary	false	local_es1	https://cdn.ntv.ru/unknown_russia/tracks-v1a1/playlist.m3u8	-
+Fast-933dd7bd6b300d29.se	History Hit	documentary	false	selg	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-historyhit-lgse/playlist.m3u8	-
+Fast-545e2348e3808c1d.se	Love Pets	outdoor	false	ssungswe	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01576-blueskyeenterta-lovepetsemea-samsungse/playlist.m3u8	-
+Fast-9c715b70a68ab924.se	Red Bull TV	sports	false	selg	https://bff6800723004ba983dd665305a18840.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/Linear-641-WORB-EU-EN-FAST-LG_SE/641/lgtv/hls/master/playlist.m3u8	-
+Fast-578bf0ae2c307778.se	Red Rock	entertainment	false	selg	https://amg01487-amg01487c6-amgplt0044.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01487-amg01487c6-amgplt0044/playlist.m3u8	-
+Fast-409c5665dfa42aed.se	That's 90s00s	music	false	selg	https://amg01076-amg01076c19-lg-se-10336.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightning-now90s00s-lgse/playlist.m3u8	-
+Samsung-ab76446e0d973dd3.se	The Wicked Tuna Channel	documentary	false	ssungswe	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00353-lionsgatestudio-wickedtunase-samsungse/playlist.m3u8	-
+Fast-dce2aba158541224.se	Wild At Heart	outdoor	false	selg	https://amg01487-amg01487c7-amgplt0044.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01487-amg01487c7-amgplt0044/playlist.m3u8	-
+Fast-ae1a0c4e0a4be8c9.se	Wild Planet (UK)	outdoor	false	ssungswe	https://amg00477-samsunguk-wilderplanet-samsunguk-samsunguk-yt0go.amagi.tv/playlist/amg00477-samsunguk-wilderplanet-samsunguk-samsunguk/playlist.m3u8	-
+Fast-50df5a14ec50206a.sg	ABC Factual	entertainment	false	sglg	https://amg00672-amg00672c8-amgplt0400.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00672-amg00672c8-amgplt0400/playlist.m3u8	-
+Fast-f17cf1e2c39450dd.th	TP Channel	entertainment	false	sopon	https://tv-live.tpchannel.org/live/tv_360p.m3u8	-
+BeyazTV.tr	Beyaz TV	other	false	discev	https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8	-
+BloombergHT.tr	Bloomberg HT	business	false	discev	https://ensonhaber-live.ercdn.net/bloomberght/bloomberght.m3u8	-
+DimTV.tr	Dim TV	news	false	hayat	https://live.artidijitalmedya.com/artidijital_dimtv/dimtv/chunks.m3u8	-
+EuroD.tr	Euro D	general	false	hayat	https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/track_4_1000/playlist.m3u8	-
+Fast-fee19db5eb67f816.tr	GRT Gaziantep TV	general	false	hayat	https://live.artidijitalmedya.com/artidijital_grt/grt/chunks.m3u8	-
+HaberGlobal.tr	Haber Global	news	false	hayat	https://tv.ensonhaber.com/haberglobal/haberglobal_720p.m3u8	-
+Fast-9fbfeaf2553c7050.tr	Habertürk	news	false	discev	https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/haberturktv/haberturktv_1080p.m3u8	-
+Fast-e5f14428bd4a34c0.tr	İkra TV	religious	false	hayat	https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/chunks.m3u8	-
+Fast-128faa80350e8fd4.tr	İzmir Time 35 TV	general	false	hayat	https://cdn-time35tv.yayin.com.tr/time35tv/time35tv/playlist.m3u8	-
+Fast-b40a9113b0fc7ba3.tr	Kanal Plus	general	false	hayat	https://live.artidijitalmedya.com/artidijital_kanalplus/kanalplus/mpeg/playlist.m3u8	-
+Fast-80af5ef9f31975fc.tr	Mavi Karadeniz	general	false	mavi	https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/chunks.m3u8	-
+Fast-383909b7c150a9de.tr	MedyaHaber TV	news	false	discev	https://hlspackager.akamaized.net/live/DB/MEDYA_HABER/HLS/MEDYA_HABER.m3u8	-
+Fast-ae1fb22d1997e4dd.tr	Number One TV	music	false	discev	https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e17cd6360b_1/playlist.m3u8	-
+Fast-49642bdda750673f.tr	PowerTürk	music	false	mavi	https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/chunks.m3u8	-
+ShowTV.tr	Show TV	other	false	discev	https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv.m3u8	-
+Fast-ca95d7c3e811fef1.tr	Viva TV	music	false	mavi	https://yayin.santraltr.com/hls/vivatv.m3u8	-
+SuspilneKyiv.ua	Суспільне. Київ	general	false	canya778	https://ext.cdn.nashnet.tv/228.0.0.41/index.m3u8	-
+SuspilneKultura.ua	Суспільне. Культура	culture	false	canya778	https://ext.cdn.nashnet.tv/228.0.0.141/index.m3u8	-
+Fast-fcd1dbbd81a40088.uk	ABC Factual Australia	entertainment	false	gblg	https://amg00672-amg00672c8-amgplt0029.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00672-amg00672c8-amgplt0029/playlist.m3u8	-
+AkaalChannel.uk	Akaal Channel	religious	false	local_uk1	https://cdn-globecast.akamaized.net/live/eds/akaal_tv/hls1_smart_akaal/index.m3u8	-
+Fast-4210bbb2e38742be.uk	AMC Reality	entertainment	false	gblg	https://amg30886-amg30886c3-amgplt0029.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg30886-amg30886c3-amgplt0029/playlist.m3u8	-
+Pluto-65031534d545e9000881ed10.uk	British Screen Classics	movies	false	rakuten_uk	https://amg00654-itv-amg00654c25-rakuten-gb-8165.playouts.now.amagi.tv/playlist/amg00654-itvstudiosfast-britishscreenclassics-rakutengb/playlist.m3u8	-
+Samsung-c03a24a92b0b14ba.uk	Crime & Justice	documentary	false	rakuten_uk	https://linear-549.frequency.stream/dist/rakuten-uk/549/hls/master/playlist.m3u8	-
+Fast-1f28d12730af9f84.uk	Daystar TV	entertainment	false	gblg	https://amg22111-amg22111c2-amgplt0029.playout.now3.amagi.tv/playlist_cmaf.m3u8	-
+Fast-0d5459fb00f5d267.uk	Euronews	news	false	local_uk1	https://cdn-euronews.akamaized.net/live/eds/euronews-en/25080/euronews-en.m3u8	-
+Fast-c658bc23946dbab0.uk	Graham Norton	entertainment	false	rakuten_uk	https://amg00654-itv-amg00654c35-rakuten-gb-7598.playouts.now.amagi.tv/playlist/amg00654-itvstudiosfast-grahamnortonenglish-rakutengb/playlist.m3u8	-
+HobbyMaker.uk	Hobby Maker	lifestyle	false	local_uk1	https://lo3.gemporia.com/abrhobbymakerukgfx/smil:livestream.smil/playlist.m3u8	-
+Rakuten-0f613c8294522a4b.uk	Hotel Inspector	entertainment	false	rakuten_uk	https://amg00654-itv-amg00654c4-rakuten-uk-5263.playouts.now.amagi.tv/playlist/amg00654-itvstudiosfast-hotelinspector-rakutenuk/playlist.m3u8	-
+JewelleryMaker.uk	Jewellery Maker	shop	false	local_uk1	https://lo3.gemporia.com/abrjewellerymaker/smil:livestream.smil/playlist.m3u8	-
+Fast-18366247a432992b.uk	Red Bull TV	sports	false	rakuten_uk	https://2787e534302e485b87b77d5ba7979385.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-932-WORBUKENFAST-RAKUTEN_UK/932/rakuten/hls/master/playlist.m3u8	-
+Fast-506ed4a897249b5d.uk	Super Bowl Champions	sports	false	rakuten_uk	https://amg00627-amg00627c71-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00627-amg00627c71-amgplt0018/playlist.m3u8	-
+Fast-354c19c4ceef56a7.uk	The Walking Dead	series	false	gblg	https://amg30886-amg30886c4-amgplt0029.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg30886-amg30886c4-amgplt0029/playlist.m3u8	-
+Fast-ec55c9bde16db45e.uk	WeatherSpy	weather	false	gblg	https://85e22f5f.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfV2VhdGhlclNweV9ITFM/playlist.m3u8	-
+Fast-f152b89affc7f8bd.uk	wedo movies	movies	false	gblg	https://movies4free-lg.amagi.tv/hls/amagi_hls_data_videosolu-movies4free-lg/CDN/master.m3u8	-
+Fast-b36e83a2602a18a1.uk	YTN	entertainment	false	gblg	https://amg01614-amg01614c1-amgplt0029.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01614-amg01614c1-amgplt0029/playlist.m3u8	-
+Fast-8b7d0b0c7088258c.us	5-Minute Crafts	lifestyle	false	whaletvplus_us	https://amg02051-amg02051c7-rlaxx-us-6631.playouts.now.amagi.tv/playlist/amg02051-admecyltd-5minutecraftsenglish-rlaxxus/playlist.m3u8	-
+Pluto-66b646f9cd0d3100086af83c.us	60 Minutes	news	false	local_us1	https://60mi203g0hb.airspace-cdn.cbsivideo.com/master.m3u8	-
+AccuWeatherNOW.us	AccuWeather NOW	weather	false	local_us1	https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweatherinc-accuweather-ono/playlist.m3u8	-
+AKCTV.us	AKC TV	outdoor	false	local_es1	https://install.akctvcontrol.com/speed/broadcast/141/desktop-playlist.m3u8	-
+AlwaysFunnyVideos.us	Always Funny Videos	series	false	local_us1	https://linear-12.frequency.stream/dist/localnow/12/hls/master/playlist.m3u8	-
+Fast-1dfab373774a96fd.us	Athol Orange Community Television 13	public	false	ebcam	https://reflect-vod-athol.cablecast.tv/live-1/live/stream-1/live.m3u8	-
+Sofast-a72f4ba976f6e6db.us	Bollywood 4U	entertainment	false	whaletvplus_us	https://streams2.sofast.tv/ptnr-whaletv/title-BOLLYWOOD-4U-ENG_WHALETV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/f89681f7-77ad-4107-aff3-74c8a14a0ad6/manifest.m3u8	-
+Fast-81449ce6499b4cde.us	Bollywood TV	entertainment	false	whaletvplus_us	https://streams2.sofast.tv/ptnr-whaletv/title-BOLLYWOOD_TV_WHALETV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cae34a37-c6fd-492e-a83f-4bbc494cf3b6/manifest.m3u8	-
+BratTV.us	Brat TV	kids	false	whaletvplus_us	https://amg00350-amg00350c1-rlaxx-us-6982.playouts.now.amagi.tv/playlist/amg00350-bratstudiofast-brat-rlaxxus/playlist.m3u8	-
+CaliforniaMusicChannel.us	California Music Channel	music	false	cineverse	https://cmc-cmctv-cineverse.amagi.tv/hls/amagi_hls_data_cmcAAAAAA-cmc-cineverse/CDN/playlist.m3u8	-
+Fast-4facf538473db71f.us	Cowboy+ Sports	sports	false	famelack	https://a-cdn.klowdtv.com/live3/cowboy_720p/playlist.m3u8	-
+Samsung-997b65f9c2bdf5b2.us	CraftsyTV	lifestyle	false	local_us1	https://linear-492.frequency.stream/dist/tnmarketing/492/hls/master/playlist.m3u8	-
+Fast-aa76f7de76944422.us	Crime Scenes	documentary	false	tablo	https://amg00136-wbd-amg00136c15-tablo-us-7098.playouts.now.amagi.tv/playlist.m3u8	-
+Samsung-fc816f8efcefde23.us	CW FOREVER	series	false	local_us1	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01312-nexstarmediagro-cwforever-nondrmhlstsv2-cw/playlist.m3u8	-
+Samsung-2bb870bfac0039e6.us	CW Gold	series	false	local_us1	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01312-nexstarmediagro-cwgold-nondrmhlstsv2-cw/playlist.m3u8	-
+Fast-37a12edb2c39d0ff.us	EarthXtra	entertainment	false	local_us1	https://amg01557-earthx-amg01557c1-plex-us-2815.playouts.now.amagi.tv/playlist/amg01557-earthxfast-earthxtra-plexus/playlist.m3u8	-
+EstrellaGames.us	Estrella Games	entertainment	false	local_us1	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00567-estrellamedia-estrellagames-estrellamedia/playlist.m3u8	-
+EstrellaNews.us	Estrella News	news	false	local_us1	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00567-estrellamedia-estrellanews-estrellamedia/playlist.m3u8	-
+Fast-02c320ae03796dc7.us	Falmouth Community Television 6 Public	public	false	ebcam	https://reflect-falmouth.cablecast.tv/live-21/live/stream-4/live.m3u8	-
+Fast-40f394abfbc84de9.us	Falmouth Community Television Education	education	false	ebcam	https://reflect-falmouth.cablecast.tv/live-18/live/stream-2/live.m3u8	-
+Farscape.us	Farscape	series	false	local_us1	https://linear-731.frequency.stream/mt/dice/731/hls/master/playlist.m3u8	-
+Fast-5c3d732cc7c93a6e.us	Finepoint	entertainment	false	tcl	https://amg00450-amg00450c2-tcl-us-3993.playouts.now.amagi.tv/playlist.m3u8	-
+Fast-a45046f56df2e52d.us	FRANCE 24	news	false	whaletvplus_us	https://amg00106-amg00106c1-rlaxx-gb-7634.playouts.now.amagi.tv/playlist/amg00106-france24fast-france24-rlaxxgb/playlist.m3u8	-
+Fast-593d6957b2df8db4.us	FreeTV Sureño	series	false	local_us1	https://oly-fresur.otteravision.com/oly/fresur/fresur.m3u8	-
+Fast-5648dc11354874a0.us	GB News	news	false	tcl	https://amg01076-lightning-amg01076c7-tcl-us-2467.playouts.now.amagi.tv/playlist/amg01076-lightning-gbnews-tclus/playlist.m3u8	-
+Fast-2495600ac7dcae1d.us	GoProTV	sports	false	whaletvplus_us	https://linear-891.frequency.stream/dist/freelivesports-whaletv/891/hls/master/playlist.m3u8	-
+Fast-c4ec4566749f40f8.us	Gusto TV	lifestyle	false	whaletvplus_us	https://amg01077-gustoworldwidem-gusto-zeasn-aivmr.amagi.tv/playlist/amg01077-gustoworldwidem-gusto-zeasn/playlist.m3u8	-
+Fast-c4ec4566749f40f8.us	Gusto TV	lifestyle	false	local_us1	https://amg01077-gustoworldwidem-gustous-ono-m2hqj.amagi.tv/playlist/amg01077-gustoworldwidem-gustous-ono/playlist.m3u8	-
+Fast-c4ec4566749f40f8.us	Gusto TV	lifestyle	false	local_us2	https://amg01077-gustoworldwidem-gustous-selecttv-ud0uo.amagi.tv/playlist/amg01077-gustoworldwidem-gustous-selecttv/playlist.m3u8	-
+HBCUGOSports.us	HBCU-GO Sports	sports	false	local_us1	https://d28obgv5cdwxub.cloudfront.net/playlist.m3u8	-
+Fast-9245ef85539db344.us	Holidayscapes	entertainment	false	local_us1	https://ott-linear-channels.stingray.com/holidayscapes/master.m3u8	-
+Fast-9847fe3a4b93dfec.us	Homeful	lifestyle	false	tablo	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01446-blueantmediacan-homefulus-tablo/playlist.m3u8	-
+Sofast-d929873c327e313a.us	Homerun TV	sports	false	whaletvplus_us	https://streams2.sofast.tv/ptnr-whaletv/title-HOMERUN_TV_WHALETV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4aada965-4b52-408e-953b-c4faed910a8c/master.m3u8	-
+Sofast-66631eea600effdc.us	Hoop TV	sports	false	whaletvplus_us	https://streams2.sofast.tv/ptnr-whaletv/title-Hoop_TV_WHALETV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/81e9d95d-22cd-441b-aa7d-fd732b15f38c/master.m3u8	-
+Sofast-2bf6f2eb7c9c2115.us	Hunt Fish TV	outdoor	false	whaletvplus_us	https://streams2.sofast.tv/ptnr-whaletv/title-HUNT_FISH_TV_WHALETV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/0e7b5dc5-af48-45be-aec8-ca327aab016b/master.m3u8	-
+InTouchPlus.us	InTouch+	religious	false	whaletvplus_us	https://amg01540-amg01540c2-rlaxx-us-6581.playouts.now.amagi.tv/playlist/amg01540-apexmediafast-intouchplus-rlaxxus/playlist.m3u8	-
+Fast-a70163c1ccab69cc.us	Joel Osteen	religious	false	local_us1	https://linear-860.frequency.stream/dist/localnow/860/hls/master/playlist.m3u8	-
+JohnnyCarsonTV.us	Johnny Carson TV	series	false	local_us1	https://amg00163-shoutfactory-johnnycarson-zype-qinx1.amagi.tv/playlist/amg00163-shoutfactory-johnnycarson-zype/playlist.m3u8	-
+KartoonChannel.us	Kartoon Channel!	kids	false	local_us1	https://gnb-kc-co.otteravision.com/gnb/kc_co/kc_co.m3u8	-
+Fast-087050f1fb0eb6ff.us	Les Amours	entertainment	false	tcl	https://amg02393-awpg-amg02393c3-tcl-us-2152.playouts.now.amagi.tv/playlist/amg02393-awpg-leszamours-tclus/playlist.m3u8	-
+Fast-d94ef37a8a70d977.us	Lesanges	entertainment	false	tcl	https://amg02393-awpg-amg02393c5-tcl-us-2154.playouts.now.amagi.tv/playlist/amg02393-awpg-lesanges-tclus/playlist.m3u8	-
+LocalNow.us	Local Now	news	false	local_us1	https://djocnjwtkehj4.cloudfront.net/37c4ba92985d8d79/746ac1558408920b/playlist.m3u8	-
+Fast-9ceb3aa6a0e9c47a.us	Love Nature	outdoor	false	tablo	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00090-blueantllc-lovenatureus-tablo/playlist.m3u8	-
+Fast-aae885a9d207a1ea.us	Marshfield Community Television	public	false	ebcam	https://livestream.telvue.com/marshfieldcmttv1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8	-
+Sofast-a34f8fc00d3e4116.us	Mercury+	entertainment	false	whaletvplus_us	https://streams2.sofast.tv/ptnr-whaletv/title-MERCURY-ENG_WHALETV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b4fde2e8-fc97-4947-b562-fb681cbee132/master.m3u8	-
+Fast-b3f7757faca3e457.us	Movie Music by Stingray	music	false	local_us1	https://lotus.stingray.com/manifest/cmusic-cme004-montreal/web/master.m3u8	-
+Fast-0b5b9b72ee649bf2.us	MTRSPRT 1	entertainment	false	tcl	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02873-kravemedia-mtrspt1-tcl/playlist.m3u8	-
+MysteryScienceTheater3000.us	Mystery Science Theater 3000	comedy	false	local_us1	https://shoutfact-mst3k-ts-zype-jgfey.amagi.tv/playlist/shoutfact-mst3k-ts-zype/playlist.m3u8	-
+NBCLXHome.us	NBC LX Home	lifestyle	false	local_us1	https://xumo-drct-ch486-uqd91.fast.nbcuni.com/live/master.m3u8	-
+Fast-3749106f27545b27.us	Nolly Africa	entertainment	false	whaletvplus_us	https://amg02784-amg02784c1-rlaxx-us-3674.playouts.now.amagi.tv/playlist/amg02784-nollyafricafast-nollyafricahd-rlaxxus/playlist.m3u8	-
+Fast-ee91e70453ed9f6a.us	NTD	entertainment	false	whaletvplus_us	https://amg17596-ntdtv-amg17596c1-rlaxx-us-3732.playouts.now.amagi.tv/playlist/amg17596-newtangdynastytelevision-ntdtv-rlaxxus/playlist.m3u8	-
+OutdoorAmerica.us	Outdoor America	outdoor	false	local_us1	https://linear-600.frequency.stream/mt/obsessionmedia/600/hls/master/playlist.m3u8	-
+Fast-0409a8185fc051cb.us	Outside	entertainment	false	local_us1	https://outsidetv-oando.amagi.tv/playlist.m3u8	-
+OutsideTV.us	Outside TV	outdoor	false	tablo	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00354-outsidetv-outsidetv-tablo/playlist.m3u8	-
+Sofast-5e3574055a371a9b.us	PeekFlick	entertainment	false	whaletvplus_us	https://streams2.sofast.tv/ptnr-whaletv/title-peekflick_WHALETV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3d598406-4814-4e45-b24e-b4906401f431/master.m3u8	-
+PeopleAreAwesome.us	People Are Awesome	entertainment	false	whaletvplus_us	https://linear-175.frequency.stream/dist/whaletvplus/175/hls/master/playlist.m3u8	-
+PickleballTV.us	Pickleball TV	sports	false	local_us1	https://amg01444-tennischannel-amg01444c3-tennischannel-us-1912.playouts.now.amagi.tv/playlist.m3u8	-
+PursuitUP.us	PursuitUP	outdoor	false	local_us1	https://linear-205.frequency.stream/dist/freecast/205/hls/master/playlist.m3u8	-
+Fast-da183a39d89757f9.us	Qello Concerts by Stingray	music	false	local_us1	https://lotus.stingray.com/manifest/qello-qello001-montreal/web/master.m3u8	-
+Fast-40344e326820a480.us	Qwest TV	music	false	local_us1	https://amg00447-qwesttv-qwestjazz-ono-j1adh.amagi.tv/playlist/amg00447-qwesttv-qwestjazz-ono/playlist.m3u8	-
+Fast-e0faee1b1cb14f17.us	Reuters	news	false	tcl	https://amg00453-reuters-amg00453c1-tcl-us-3947.playouts.now.amagi.tv/playlist.m3u8	-
+SalemNewsChannel.us	Salem News Channel	news	false	local_us1	https://snc-ono.amagi.tv/playlist.m3u8	-
+ScrippsNews.us	Scripps News	news	false	tablo	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-scrippsnews-tablo/playlist.m3u8	-
+Vizio-5959a288a48cf084.us	Sensical Gaming	entertainment	false	local_us1	https://sensical8up-oando.amagi.tv/playlist.m3u8	-
+Samsung-7a83cf33b327a182.us	Sensical Jr	kids	false	local_us1	https://sensical2up-oando.amagi.tv/playlist.m3u8	-
+Samsung-045d5afd2bd6871d.us	Sensical Makers	entertainment	false	local_us1	https://sensical5up-oando.amagi.tv/playlist.m3u8	-
+Fast-175642ee8a6c3aa0.us	Shout! TV	classic	false	local_us1	https://amg00163-shoutfactory-shoutfactorytv-zype-psuhs.amagi.tv/playlist/amg00163-shoutfactory-shoutfactorytv-zype/playlist.m3u8	-
+Fast-6dc678da80e6bc41.us	Sooner: Next Gen	entertainment	false	whaletvplus_us	https://streams2.sofast.tv/ptnr-whaletv/title-Sooner_Next_WHALETV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/24b538c0-e8f3-4c80-b513-348322707ca7/master.m3u8	-
+Sofast-205f27506dc0d07d.us	Sport Fishing TV	sports	false	whaletvplus_us	https://streams2.sofast.tv/ptnr-whaletv/title-SPORT-FISHING-TV-ENG_WHALETV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/8cdaa3a1-be8c-447d-af2f-d9293483a49c/manifest.m3u8	-
+Fast-6cb5ffd918590aa1.us	Stingray Alternative	music	false	local_us1	https://lotus.stingray.com/manifest/ose-102ads-montreal/web/master.m3u8	-
+Fast-e29c2abe4d8a1795.us	Stingray Classic Rock	music	false	local_us1	https://lotus.stingray.com/manifest/ose-101ads-montreal/web/master.m3u8	-
+Fast-eaa57b32cbd9bae7.us	Stingray Classica	music	false	local_us1	https://lotus.stingray.com/manifest/classica-cla008-montreal/web/master.m3u8	-
+Fast-e74c30a1209a8d2a.us	Stingray Flashback 70s	music	false	local_us1	https://lotus.stingray.com/manifest/ose-115ads-montreal/web/master.m3u8	-
+Fast-0884928c24f7e46d.us	Stingray Hip-Hop/R&B	music	false	local_us1	https://lotus.stingray.com/manifest/ose-133ads-montreal/web/master.m3u8	-
+Fast-e5bb7e88b7950f69.us	Stingray Hit List	music	false	local_us1	https://lotus.stingray.com/manifest/ose-107ads-montreal/web/master.m3u8	-
+Fast-9b1308d6a1286533.us	Stingray Naturescape Stream	music	false	local_us1	https://lotus.stingray.com/manifest/naturescape-a003-losangeles/web/master.m3u8	-
+Fast-aa89ffa3a54d01d0.us	Stingray Nothin' But 90s	music	false	local_us1	https://lotus.stingray.com/manifest/ose-142ads-montreal/web/master.m3u8	-
+Fast-f362e8053b4dd3f9.us	Stingray Remember the 80s	music	false	local_us1	https://lotus.stingray.com/manifest/ose-128ads-montreal/web/master.m3u8	-
+Fast-5bb6144a52469a68.us	Stingray Soul Storm	music	false	local_us1	https://lotus.stingray.com/manifest/ose-134ads-montreal/web/master.m3u8	-
+Fast-abdfbd47d4d361bc.us	Stingray Y2K	music	false	local_us1	https://lotus.stingray.com/manifest/ose-232ads-montreal/web/master.m3u8	-
+Fast-7eb3d3b2b74beed8.us	Stingray Éxitos del Momento	music	false	local_us1	https://lotus.stingray.com/manifest/ose-190ads-montreal/web/master.m3u8	-
+TastemadeTravel.us	Tastemade Travel	cooking	false	local_us1	https://amg00047-tastemade-tastemadetravelenglish24i-new.amagi.tv/playlist.m3u8	-
+TheCarolBurnettShow.us	The Carol Burnett Show	classic	false	local_us1	https://amg00163-shoutfactory-carolburnett-zype-ceama.amagi.tv/playlist/amg00163-shoutfactory-carolburnett-zype/playlist.m3u8	-
+Fast-4b862a14c2be3dad.us	The Tennis Channel 2	sports	false	local_us1	https://amg01444-tennischannel-amg01444c2-lg-us-959.playouts.now.amagi.tv/playlist.m3u8	-
+TheYoungTurks.us	The Young Turks	news	false	local_us1	https://tyt-xumo-us.amagi.tv/master.m3u8	-
+Fast-1a9ab773b02ef21d.us	Top True Crime	documentary	false	tcl	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00520-tcl-toptruecrime-tcl/playlist.m3u8	-
+Fast-a2f9225a30888862.us	Trace Urban	music	false	whaletvplus_us	https://amg01131-tracetv-amg01131c1-rlaxx-us-6574.playouts.now.amagi.tv/playlist/amg01131-tracetvfast-traceurban-rlaxxus/playlist.m3u8	-
+VSiN.us	VSiN	other	false	local_us2	https://sg1.rcncdn.com/v1/master/16e9277d8d88a943c7cf93cb0e6ad4b8a5729648/streamguys/playlist.m3u8	-
+Fast-eb7c8122f4202e9d.us	Waltham Community Access	public	false	ebcam	https://livestream.telvue.com/walthumcmttv1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8	-
+Fast-ef205ddb7bde8718.us	Wedo Big Stories German subtitles	documentary	false	tcl	https://amg00735-amg00735c11-tcl-us-3653.playouts.now.amagi.tv/playlist.m3u8	-
+Fast-ab541a37763c7516.us	Wedo Big Stories Italian subtitles	documentary	false	tcl	https://amg00735-amg00735c1-tcl-us-3654.playouts.now.amagi.tv/playlist.m3u8	-
+Fast-3e9ce0fa3cc7d28b.us	Wedo Movies French subtitles	movies	false	tcl	https://amg00735-amg00735c8-tcl-us-3626.playouts.now.amagi.tv/playlist.m3u8	-
+Fast-1f2b0b29d8ca67fa.us	Wedo Movies German	movies	false	tcl	https://amg00735-amg00735c10-tcl-us-3625.playouts.now.amagi.tv/playlist.m3u8	-
+Fast-1c153567499f37c7.us	Wedo TV Amor Spanish	entertainment	false	tcl	https://amg00735-amg00735c15-tcl-us-3623.playouts.now.amagi.tv/playlist.m3u8	-
+Samsung-861eea5ef9ddf977.us	Western Bound	movies	false	famelack	https://a-cdn.klowdtv.com/live3/westernbound_720p/playlist.m3u8	-
+WFTSTV321.us	WFTS-TV 32.1	news	false	tablo	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ewscripps-wfts-tablo/playlist.m3u8	-
+Fast-9fe730acb49b981d.us	WJBK	entertainment	false	local_duck	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-fox2detroitwjbk-vizious/playlist.m3u8	-
+Fast-38d0e7327b70a710.us	WTVF	news	false	tablo	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ewscripps-wtvf-tablo/playlist.m3u8	-
+Fast-1a7d70bb0b6653bc.us	ZenLIFE by Stingray	relax	false	local_us1	https://lotus.stingray.com/manifest/zenlife-zen001-montreal/web/master.m3u8	-
+Fast-5429fb95ce3f54b9.vn	Đồng Tháp TV	general	false	sopon	https://618b88f69e53b.streamlock.net/THDT/thdttv/playlist.m3u8	-

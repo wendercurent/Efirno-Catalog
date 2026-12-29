@@ -1,0 +1,27 @@
+Плейлист;Отобрано адресов;Страны;Источник
+vidaa;100;AT, AU, BE, CA, CH, DE, ES, FI, FR, GR, IT, LU, MX, NL, PL, UK, US;https://www.apsattv.com/vidaa.m3u
+in_tam;35;IN;https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/main/channels.m3u
+us_local;33;US;https://raw.githubusercontent.com/WildContagion/TV/main/us/locals.m3u
+es_teleonline;27;CO, EE, ES, UK, US;https://raw.githubusercontent.com/teleonline/listas/main/tv.m3u8
+tclplus;27;US;https://www.apsattv.com/tclplus.m3u
+firetv;13;US;https://www.apsattv.com/firetv.m3u
+us_usa;11;US;https://raw.githubusercontent.com/WildContagion/TV/main/us/us.m3u
+us_xumo;10;US;https://raw.githubusercontent.com/WildContagion/TV/main/streams/xumo.m3u
+localnow;7;US;https://www.apsattv.com/localnow.m3u
+us_ota;7;US;https://raw.githubusercontent.com/WildContagion/TV/main/us/ota.m3u
+sportstv;5;US;https://www.apsattv.com/sportstv.m3u
+krlg;4;KR;https://www.apsattv.com/krlg.m3u
+tcl;4;US;https://www.apsattv.com/tcl.m3u
+in_kan;3;IN;https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/main/channels-kn.m3u
+us_buddyxumo;3;US;https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_playlist.m3u
+br_forat;2;BR;https://raw.githubusercontent.com/foratedio/iptv-1/main/lists/brazil.m3u
+fr_wild;2;FR;https://raw.githubusercontent.com/WildContagion/TV/main/europe/fr.m3u
+hp;2;US;https://www.apsattv.com/hp.m3u
+it_wild;2;IT;https://raw.githubusercontent.com/WildContagion/TV/main/europe/it.m3u
+pt_wild;2;PT;https://raw.githubusercontent.com/WildContagion/TV/main/europe/pt.m3u
+ar_ctv;1;AR;https://raw.githubusercontent.com/camammoli/iptv/master/canales.m3u
+br_abertos;1;BR;https://gist.githubusercontent.com/donaldlibanio-design/0872507c00f1eb3623d8018bb652852c/raw
+in_mal;1;IN;https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/main/channels-ml.m3u
+klowd;1;US;https://www.apsattv.com/klowd.m3u
+kogantvplus;1;AU;https://www.apsattv.com/kogantvplus.m3u
+nz_wild;1;NZ;https://raw.githubusercontent.com/WildContagion/TV/main/pacific/nz.m3u
